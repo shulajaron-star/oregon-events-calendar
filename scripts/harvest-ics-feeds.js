@@ -282,12 +282,13 @@ async function harvestICSFeeds() {
         };
 
         // Check if event already exists
-        const key = matchKey(eventObj.title, eventObj.start);
+        // (named eventKey so it does not shadow the loop's `key`)
+        const eventKey = matchKey(eventObj.title, eventObj.start);
         const existingIndex = existingEvents.findIndex(
-          e => e.id === eventId || matchKey(e.title, e.start) === key
+          e => e.id === eventId || matchKey(e.title, e.start) === eventKey
         );
         const alreadyPending = pendingEvents.some(
-          e => e.id === eventId || matchKey(e.title, e.start) === key
+          e => e.id === eventId || matchKey(e.title, e.start) === eventKey
         );
 
         if (existingIndex === -1) {

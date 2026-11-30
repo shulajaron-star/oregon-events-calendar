@@ -256,11 +256,24 @@ async function scrapeOLS(page) {
           const endDateEl = el.querySelector('div.c-event-date-stub__end-date.end-date');
           const endDate = endDateEl?.textContent?.trim();
 
+          // OLS shows dates without a year (e.g. "Jan 10"). Use this year,
+          // or next year if that date is more than 30 days ago.
+          const yearFor = (text) => {
+            const stated = text.match(/\b(20\d{2})\b/);
+            if (stated) return stated[1];
+            const now = new Date();
+            const cutoff = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 30);
+            const guess = new Date(`${text} ${now.getFullYear()}`);
+            return !isNaN(guess.getTime()) && guess < cutoff ? now.getFullYear() + 1 : now.getFullYear();
+          };
+
           let dateText = startDate || '';
-          if (endDate && endDate !== startDate) {
-            dateText = `${startDate} to ${endDate} 2026`; // Add year since debug shows "Nov 19"
+          if (startDate && /\b20\d{2}\b/.test(startDate)) {
+            dateText = startDate;
+          } else if (endDate && endDate !== startDate) {
+            dateText = `${startDate} to ${endDate} ${yearFor(startDate)}`;
           } else if (startDate) {
-            dateText = `${startDate} 2026`;
+            dateText = `${startDate} ${yearFor(startDate)}`;
           }
 
           // Extract time if present (using <time> tag, not div)
