@@ -1,3 +1,4 @@
+const { requireAdmin } = require('./_shared/auth');
 // This function deletes a form submission from Netlify Forms
 
 exports.handler = async (event, context) => {
@@ -7,6 +8,8 @@ exports.handler = async (event, context) => {
       body: JSON.stringify({ error: 'Method not allowed' })
     };
   }
+  const denied = requireAdmin(event);
+  if (denied) return denied;
 
   try {
     const { submissionId } = JSON.parse(event.body);

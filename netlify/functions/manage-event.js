@@ -1,3 +1,4 @@
+const { requireAdmin } = require('./_shared/auth');
 // This function manages events in events.json:
 // - Delete an event by ID
 // - Update an event's status (e.g., mark as cancelled)
@@ -9,6 +10,8 @@ exports.handler = async (event, context) => {
       body: JSON.stringify({ error: 'Method not allowed' })
     };
   }
+  const denied = requireAdmin(event);
+  if (denied) return denied;
 
   try {
     const { action, eventId, updates, eventData } = JSON.parse(event.body);

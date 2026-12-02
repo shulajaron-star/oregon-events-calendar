@@ -1,3 +1,4 @@
+const { requireAdmin } = require('./_shared/auth');
 // Reject a harvested pending event: remove it from data/events-pending.json and
 // add it to data/events-rejected.json so the weekly harvest won't bring it back.
 const { readJson, removeFromPending, rememberRejected } = require('./_shared/pending-store');
@@ -6,6 +7,8 @@ exports.handler = async (event) => {
   if (event.httpMethod !== 'POST') {
     return { statusCode: 405, body: JSON.stringify({ error: 'Method not allowed' }) };
   }
+  const denied = requireAdmin(event);
+  if (denied) return denied;
   if (!process.env.GITHUB_TOKEN) {
     return { statusCode: 500, body: JSON.stringify({ error: 'GITHUB_TOKEN not configured' }) };
   }

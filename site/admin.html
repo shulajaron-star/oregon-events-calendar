@@ -511,6 +511,51 @@
         width: 100%;
       }
     }
+
+    /* Pending review: decide every event, then publish once */
+    .review-bar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      padding: 0.75rem 1rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 1rem;
+    }
+    .review-bar .review-counts { flex: 1; min-width: 220px; }
+    .review-bar .review-counts strong { margin-right: 0.75rem; }
+    .submission-card.decision-approve { border-left-color: var(--success); background: #f0fbf4; }
+    .submission-card.decision-reject { border-left-color: var(--danger); background: #fdf2f1; opacity: 0.75; }
+    .decision-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
+      background: #eef2f7;
+      color: #4b5563;
+    }
+    .decision-approve .decision-badge { background: var(--success); color: white; }
+    .decision-reject .decision-badge { background: var(--danger); color: white; }
+    .btn.is-selected { box-shadow: inset 0 0 0 2px rgba(0,0,0,0.35); }
+    .tbd-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin-left: auto;
+      font-size: 0.9rem;
+      cursor: pointer;
+      padding: 0.25rem 0.6rem;
+      border: 1px solid var(--border);
+      border-radius: 0.25rem;
+      background: white;
+    }
   </style>
 </head>
 <body>
@@ -583,7 +628,19 @@
         <div class="alert alert-info" style="margin-bottom: 1rem;">
           <strong>🤖 Automated Discovery</strong><br>
           These events were discovered by the weekly harvester from your approved sources.
-          Review each event and approve to add it to the calendar.
+          Mark each one Approve or Reject (your choices are saved in this browser as you go),
+          then click <strong>Publish decisions</strong> once. Everything is saved in a single update,
+          so the public calendar rebuilds one time instead of once per event.
+        </div>
+        <div id="review-bar" class="review-bar" style="display: none;">
+          <div class="review-counts">
+            <strong id="review-approve-count">0 to approve</strong>
+            <strong id="review-reject-count">0 to reject</strong>
+            <span id="review-undecided-count" style="color: var(--text-light);">0 undecided</span>
+          </div>
+          <button class="btn btn-sm btn-secondary" onclick="approveAllUndecided()">Approve all undecided</button>
+          <button class="btn btn-sm btn-secondary" onclick="clearDecisions()">Clear choices</button>
+          <button id="publish-decisions-btn" class="btn btn-success" onclick="publishDecisions()" disabled>Publish decisions</button>
         </div>
         <div id="pending-loading" class="loading">
           <p>Loading pending events...</p>
@@ -819,8 +876,25 @@
     // Password is stored in environment variable, never sent to browser
 
     // Check if already logged in
-    if (sessionStorage.getItem('admin-logged-in') === 'true') {
+    // Tokens from before signed sessions have no "." in them; ask for the password again.
+    if (sessionStorage.getItem('admin-logged-in') === 'true' &&
+        (sessionStorage.getItem('admin-token') || '').includes('.')) {
       showAdmin();
+    }
+
+    // Every call to an admin function carries the session token. If the server
+    // says the session has expired, go back to the login screen.
+    async function adminFetch(url, options = {}) {
+      const headers = { ...(options.headers || {}) };
+      const token = sessionStorage.getItem('admin-token');
+      if (token) headers['Authorization'] = `Bearer ${token}`;
+      const response = await fetch(url, { ...options, headers });
+      if (response.status === 401) {
+        alert('Your admin session has expired. Please log in again. Your Approve/Reject choices are kept.');
+        logout();
+        throw new Error('Session expired');
+      }
+      return response;
     }
 
     document.getElementById('login-form').addEventListener('submit', async function(e) {
@@ -969,7 +1043,7 @@
       submitBtn.textContent = '⏳ Adding...';
 
       try {
-        const response = await fetch('/.netlify/functions/manage-event', {
+        const response = await adminFetch('/.netlify/functions/manage-event', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -1009,6 +1083,7 @@
 
     function logout() {
       sessionStorage.removeItem('admin-logged-in');
+      sessionStorage.removeItem('admin-token');
       location.reload();
     }
 
@@ -1041,7 +1116,7 @@
     async function loadSubmissions() {
       try {
         // Try Netlify function first
-        const response = await fetch('/.netlify/functions/get-submissions');
+        const response = await adminFetch('/.netlify/functions/get-submissions');
 
         if (!response.ok) {
           // For local development, show empty state with helpful message
@@ -1117,7 +1192,7 @@
     async function loadPendingItems() {
       try {
         // Try Netlify function first, fallback to local file for development
-        let response = await fetch('/.netlify/functions/get-pending');
+        let response = await adminFetch('/.netlify/functions/get-pending');
         if (!response.ok) {
           // Fallback to local files for development
           const eventsResponse = await fetch('../data/events-pending.json');
@@ -1127,9 +1202,11 @@
           const data = await response.json();
           pendingItems = data;
         }
+        restoreReviewState();
 
         document.getElementById('pending-count').textContent = pendingItems.events.length;
         document.getElementById('pending-loading').style.display = 'none';
+        updateReviewBar();
 
         if (pendingItems.events.length === 0) {
           document.getElementById('pending-list').innerHTML = `
@@ -1140,7 +1217,7 @@
             </div>
           `;
         } else {
-          document.getElementById('pending-list').innerHTML = pendingItems.events.map(renderPendingEvent).join('');
+          renderPendingList();
         }
 
       } catch (error) {
@@ -1161,16 +1238,22 @@
         month: 'short',
         day: 'numeric'
       });
-      const formattedTime = event.start.includes('T00:00:00') ? 'All day' :
+      const formattedTime = event.time_tbd ? 'Time TBD' : event.start.includes('T00:00:00') ? 'All day' :
         eventDate.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
 
+      const decision = reviewState.decisions[event._origId] || '';
+      const badge = decision === 'approve' ? '✓ Will be approved'
+        : decision === 'reject' ? '✕ Will be rejected' : 'Undecided';
+      const edited = reviewState.edits[event._origId] ? ' · edited' : '';
+
       return `
-        <div class="submission-card">
+        <div class="submission-card ${decision ? 'decision-' + decision : ''}" id="pending-card-${idx}">
           <div class="submission-header">
             <div>
               <div class="submission-title">${escapeHtml(event.title)}</div>
               <div class="submission-date">${formattedDate} at ${formattedTime}</div>
             </div>
+            <span class="decision-badge">${badge}${edited}</span>
           </div>
 
           <div class="submission-field">
@@ -1215,15 +1298,21 @@
           ` : ''}
 
           <div class="submission-actions">
-            <button class="btn btn-sm btn-success" onclick="approvePendingEvent('${escapeHtml(event.id)}')">
-              ✓ Approve & Add to Calendar
+            <button class="btn btn-sm btn-success ${decision === 'approve' ? 'is-selected' : ''}" onclick="setDecision(${idx}, 'approve')">
+              ✓ Approve
+            </button>
+            <button class="btn btn-sm btn-danger ${decision === 'reject' ? 'is-selected' : ''}" onclick="setDecision(${idx}, 'reject')">
+              ✕ Reject
             </button>
             <button class="btn btn-sm btn-secondary" onclick="showPendingEdit(${idx})">
               ✏️ Edit
             </button>
-            <button class="btn btn-sm btn-danger" onclick="rejectPendingEvent('${escapeHtml(event.id)}')">
-              ✕ Reject
-            </button>
+            ${decision ? `<button class="btn btn-sm btn-secondary" onclick="setDecision(${idx}, '')">Undo choice</button>` : ''}
+            ${event.start.includes('T00:00:00') ? `
+            <label class="tbd-toggle" title="Shows &quot;Time TBD&quot; on the calendar, and the weekly harvest looks for the time">
+              <input type="checkbox" ${event.time_tbd ? 'checked' : ''} onchange="setTimeTbd(${idx}, this.checked)">
+              Time not announced yet
+            </label>` : ''}
           </div>
 
           <div id="pending-edit-${idx}" class="edit-form" style="display: none;">
@@ -1298,7 +1387,7 @@
                 <button type="submit" class="btn btn-sm btn-success">💾 Save Edits</button>
                 <button type="button" class="btn btn-sm btn-secondary" onclick="document.getElementById('pending-edit-${idx}').style.display = 'none'">Cancel</button>
               </div>
-              <small style="color: var(--text-light);">Edits are kept on this page until you click Approve, which adds the edited event to the calendar.</small>
+              <small style="color: var(--text-light);">Saving an edit also marks the event Approve. Edits are kept in this browser until you click Publish decisions.</small>
             </form>
           </div>
         </div>
@@ -1308,6 +1397,155 @@
     function renderPendingList() {
       document.getElementById('pending-count').textContent = pendingItems.events.length;
       document.getElementById('pending-list').innerHTML = pendingItems.events.map(renderPendingEvent).join('');
+      updateReviewBar();
+    }
+
+    // ---- Review state: Approve/Reject choices and edits, kept in this browser ----
+    // Keyed by each event's id as it was harvested (_origId), so an edit that
+    // changes the title or date still points back to the right pending entry.
+    const REVIEW_KEY = 'pending-review-v1';
+    let reviewState = { decisions: {}, edits: {} };
+
+    function saveReviewState() {
+      localStorage.setItem(REVIEW_KEY, JSON.stringify(reviewState));
+    }
+
+    function restoreReviewState() {
+      try {
+        reviewState = JSON.parse(localStorage.getItem(REVIEW_KEY)) || { decisions: {}, edits: {} };
+      } catch (e) {
+        reviewState = { decisions: {}, edits: {} };
+      }
+      reviewState.decisions = reviewState.decisions || {};
+      reviewState.edits = reviewState.edits || {};
+      const live = new Set();
+      pendingItems.events = pendingItems.events.map(ev => {
+        live.add(ev.id);
+        const saved = reviewState.edits[ev.id];
+        return { ...(saved || ev), _origId: ev.id };
+      });
+      // Forget choices for events that are no longer pending
+      for (const id of Object.keys(reviewState.decisions)) if (!live.has(id)) delete reviewState.decisions[id];
+      for (const id of Object.keys(reviewState.edits)) if (!live.has(id)) delete reviewState.edits[id];
+      saveReviewState();
+    }
+
+    function setDecision(idx, decision) {
+      const ev = pendingItems.events[idx];
+      if (!ev) return;
+      if (decision) reviewState.decisions[ev._origId] = decision;
+      else delete reviewState.decisions[ev._origId];
+      saveReviewState();
+      // Redraw just this card so the page doesn't jump
+      const card = document.getElementById(`pending-card-${idx}`);
+      if (card) card.outerHTML = renderPendingEvent(ev, idx);
+      updateReviewBar();
+    }
+
+    function setTimeTbd(idx, checked) {
+      const ev = pendingItems.events[idx];
+      if (!ev) return;
+      if (checked) ev.time_tbd = true;
+      else delete ev.time_tbd;
+      const { _origId, ...clean } = ev;
+      reviewState.edits[_origId] = clean;
+      saveReviewState();
+      const card = document.getElementById(`pending-card-${idx}`);
+      if (card) card.outerHTML = renderPendingEvent(ev, idx);
+    }
+
+    function reviewCounts() {
+      let approve = 0, reject = 0;
+      for (const ev of pendingItems.events) {
+        const d = reviewState.decisions[ev._origId];
+        if (d === 'approve') approve++;
+        else if (d === 'reject') reject++;
+      }
+      return { approve, reject, undecided: pendingItems.events.length - approve - reject };
+    }
+
+    function updateReviewBar() {
+      const bar = document.getElementById('review-bar');
+      if (!bar) return;
+      const c = reviewCounts();
+      bar.style.display = pendingItems.events.length ? 'flex' : 'none';
+      document.getElementById('review-approve-count').textContent = `${c.approve} to approve`;
+      document.getElementById('review-reject-count').textContent = `${c.reject} to reject`;
+      document.getElementById('review-undecided-count').textContent = `${c.undecided} undecided (left in Pending)`;
+      const btn = document.getElementById('publish-decisions-btn');
+      if (!btn.dataset.busy) {
+        btn.disabled = c.approve + c.reject === 0;
+        const n = c.approve + c.reject;
+        btn.textContent = n ? `Publish ${n} decision${n === 1 ? '' : 's'}` : 'Publish decisions';
+      }
+    }
+
+    function approveAllUndecided() {
+      const c = reviewCounts();
+      if (!c.undecided) return;
+      if (!confirm(`Mark all ${c.undecided} undecided events as Approve?`)) return;
+      for (const ev of pendingItems.events) {
+        if (!reviewState.decisions[ev._origId]) reviewState.decisions[ev._origId] = 'approve';
+      }
+      saveReviewState();
+      renderPendingList();
+    }
+
+    function clearDecisions() {
+      if (!confirm('Clear all Approve/Reject choices? Your edits are kept.')) return;
+      reviewState.decisions = {};
+      saveReviewState();
+      renderPendingList();
+    }
+
+    async function publishDecisions() {
+      const c = reviewCounts();
+      if (c.approve + c.reject === 0) return;
+      if (!confirm(`Publish now?\n\n${c.approve} events will be added to the calendar.\n${c.reject} events will be rejected.\n${c.undecided} undecided events stay in Pending.\n\nThe public calendar rebuilds once, a few minutes after this.`)) return;
+
+      const approve = [];
+      const reject = [];
+      for (const ev of pendingItems.events) {
+        const d = reviewState.decisions[ev._origId];
+        const { _origId, ...clean } = ev;
+        if (d === 'approve') approve.push({ originalId: _origId, event: clean });
+        else if (d === 'reject') reject.push(_origId);
+      }
+
+      const btn = document.getElementById('publish-decisions-btn');
+      btn.dataset.busy = '1';
+      btn.disabled = true;
+      btn.textContent = '⏳ Publishing...';
+
+      try {
+        const response = await adminFetch('/.netlify/functions/publish-review', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ approve, reject })
+        });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.message || result.error || 'Failed to publish');
+
+        const done = new Set([...approve.map(a => a.originalId), ...reject]);
+        pendingItems.events = pendingItems.events.filter(ev => !done.has(ev._origId));
+        for (const id of done) { delete reviewState.decisions[id]; delete reviewState.edits[id]; }
+        saveReviewState();
+        delete btn.dataset.busy;
+        renderPendingList();
+        loadEvents();
+        loadChangelog();
+
+        const skipped = (result.skipped || []).map(s => `\n  • ${s.title} (${s.reason})`).join('');
+        alert(`✓ Published!\n\nAdded ${result.added.length} events and rejected ${result.rejected}.` +
+          (skipped ? `\n\nNot added:${skipped}` : '') +
+          `\n\nThe public calendar will update in a few minutes.`);
+      } catch (error) {
+        delete btn.dataset.busy;
+        updateReviewBar();
+        if (error.message !== 'Session expired') {
+          alert(`Error publishing: ${error.message}\n\nNothing was changed. Your choices are still here, so you can try again.`);
+        }
+      }
     }
 
     function showPendingEdit(idx) {
@@ -1362,9 +1600,15 @@
         categories,
         summary: get('summary')
       });
+      // Entering a start time means the time is no longer to be announced
+      if (time) delete ev.time_tbd;
       // The id includes the date, so rebuild it in case the date or title changed
       ev.id = generateEventId(ev.organizer, ev.title, date);
 
+      const { _origId, ...clean } = ev;
+      reviewState.edits[_origId] = clean;
+      reviewState.decisions[_origId] = 'approve';
+      saveReviewState();
       renderPendingList();
     }
 
@@ -1375,7 +1619,7 @@
         let data;
         // Try Netlify function first, fallback to local file for development
         try {
-          const response = await fetch('/.netlify/functions/get-events');
+          const response = await adminFetch('/.netlify/functions/get-events');
           if (response.ok) {
             data = await response.json();
           } else {
@@ -1421,7 +1665,7 @@
         let data;
         // Try Netlify function first, fallback to local file for development
         try {
-          const response = await fetch('/.netlify/functions/get-changelog');
+          const response = await adminFetch('/.netlify/functions/get-changelog');
           if (response.ok) {
             data = await response.json();
           } else {
@@ -1638,7 +1882,7 @@
         month: 'short',
         day: 'numeric'
       });
-      const formattedTime = event.start.includes('T00:00:00') ? 'All day' :
+      const formattedTime = event.time_tbd ? 'Time TBD' : event.start.includes('T00:00:00') ? 'All day' :
         eventDate.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
 
       return `
@@ -2319,7 +2563,7 @@
         button.textContent = '⏳ Approving...';
 
         // Call the approve-event function
-        const response = await fetch('/.netlify/functions/approve-event', {
+        const response = await adminFetch('/.netlify/functions/approve-event', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -2382,7 +2626,7 @@
         button.textContent = '⏳ Approving...';
 
         // Call the approve-event function with edited data
-        const response = await fetch('/.netlify/functions/approve-event', {
+        const response = await adminFetch('/.netlify/functions/approve-event', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -2434,7 +2678,7 @@
 
       // Load the event data for this issue
       try {
-        const response = await fetch('/.netlify/functions/get-events');
+        const response = await adminFetch('/.netlify/functions/get-events');
         const data = await response.json();
 
         // Find the event ID from the submission
@@ -2508,7 +2752,7 @@
       button.textContent = '⏳ Saving...';
 
       try {
-        const response = await fetch('/.netlify/functions/manage-event', {
+        const response = await adminFetch('/.netlify/functions/manage-event', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -2561,7 +2805,7 @@
         button.textContent = '⏳ Deleting...';
 
         // Call the delete-submission function
-        const response = await fetch('/.netlify/functions/delete-submission', {
+        const response = await adminFetch('/.netlify/functions/delete-submission', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ submissionId })
@@ -2602,7 +2846,7 @@
 
       try {
         // Call the manage-event function
-        const response = await fetch('/.netlify/functions/manage-event', {
+        const response = await adminFetch('/.netlify/functions/manage-event', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -2656,7 +2900,7 @@
 
       try {
         // Call the manage-event function
-        const response = await fetch('/.netlify/functions/manage-event', {
+        const response = await adminFetch('/.netlify/functions/manage-event', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -2812,7 +3056,7 @@
       button.textContent = '⏳ Saving...';
 
       try {
-        const response = await fetch('/.netlify/functions/manage-event', {
+        const response = await adminFetch('/.netlify/functions/manage-event', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -2851,93 +3095,6 @@
         } else {
           alert(`Error saving changes: ${error.message}\n\nPlease try again.`);
         }
-      }
-    }
-
-    // Pending events approval/rejection
-    // These will be handled by the approve-event function (same as manual suggestions)
-    async function approvePendingEvent(eventId) {
-      const event = pendingItems.events.find(e => e.id === eventId);
-      if (!event) {
-        alert('Error: Could not find pending event');
-        return;
-      }
-
-      // Convert event format to match what approve-event expects
-      const eventData = {
-        event_name: event.title,
-        event_url: event.registration_url || event.source_url,
-        event_date: event.start.split('T')[0],
-        event_time: event.start.includes('T00:00:00') ? '' : event.start.split('T')[1].substring(0, 5),
-        organizer: event.organizer,
-        location: event.venue || '',
-        category: event.categories && event.categories.length > 0 ? event.categories[0] : 'startup',
-        description: event.summary || ''
-      };
-
-      if (!confirm(`Approve and add "${event.title}" to the calendar?\n\nThis event was discovered by the automated harvester.`)) return;
-
-      try {
-        const button = window.event.target;
-        const card = button.closest('.submission-card');
-        button.disabled = true;
-        button.textContent = '⏳ Approving...';
-
-        // Call the approve-event function
-        const response = await fetch('/.netlify/functions/approve-event', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            eventData: eventData,
-            fullEvent: event,   // keep every harvested field (end, cost, region, format...)
-            submissionId: null  // No form submission to delete for pending events
-          })
-        });
-
-        const result = await response.json();
-
-        if (!response.ok) {
-          throw new Error(result.message || 'Failed to approve event');
-        }
-
-        // Remove from the list and redraw (keeps each Edit button on the right event)
-        pendingItems.events = pendingItems.events.filter(e => e.id !== eventId);
-        renderPendingList();
-
-        // Refresh the Manage Events tab to show the new event
-        loadEvents();
-
-        alert(`✓ Event approved!\n\nEvent ID: ${result.event.id}\n\nThe event has been added to the calendar and removed from Pending.`);
-
-      } catch (error) {
-        alert(`Error approving event: ${error.message}`);
-        button.disabled = false;
-        button.textContent = '✓ Approve & Add to Calendar';
-      }
-    }
-
-    async function rejectPendingEvent(eventId) {
-      const ev = pendingItems.events.find(e => e.id === eventId);
-      if (!ev) return;
-      if (!confirm(`Reject "${ev.title}"?\n\nIt will be removed from Pending and future harvests will skip it.`)) return;
-
-      const button = window.event && window.event.target;
-      if (button) { button.disabled = true; button.textContent = '⏳ Rejecting...'; }
-
-      try {
-        const response = await fetch('/.netlify/functions/reject-pending', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ eventId })
-        });
-        const result = await response.json();
-        if (!response.ok) throw new Error(result.message || result.error || 'Failed to reject event');
-
-        pendingItems.events = pendingItems.events.filter(e => e.id !== eventId);
-        renderPendingList();
-      } catch (error) {
-        alert(`Error rejecting event: ${error.message}`);
-        if (button) { button.disabled = false; button.textContent = '✕ Reject'; }
       }
     }
 
