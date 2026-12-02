@@ -39,6 +39,30 @@
       "start": "2027-03-04T00:00:00-08:00",
       "organizer": "Economic Development for Central Oregon (EDCO)",
       "rejected_on": "2026-12-02"
+    },
+    {
+      "id": "economic-development-made-redmond-tour-2027-06-11",
+      "key": "made in redmond tour@2027-06-11",
+      "title": "Made in Redmond Tour",
+      "start": "2027-06-11T00:00:00-07:00",
+      "organizer": "Economic Development for Central Oregon (EDCO)",
+      "rejected_on": "2026-12-02"
+    },
+    {
+      "id": "cascades-west-innova-western-university-research-symposium-2027-01-08",
+      "key": "western university research symposium@2027-01-08",
+      "title": "Western University Research Symposium",
+      "start": "2027-01-08T16:00:00-08:00",
+      "organizer": "Cascades West Innovation Hub",
+      "rejected_on": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-talk-2026-12-08",
+      "key": "ai talk@2026-12-08",
+      "title": "AI Talk",
+      "start": "2026-12-08T16:30:00-08:00",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "rejected_on": "2026-12-02"
     }
   ]
 }

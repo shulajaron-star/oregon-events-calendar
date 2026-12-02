@@ -2,6 +2,786 @@
   "changes": [
     {
       "action": "added",
+      "eventId": "klamath-lake-countie-innovation-hub-webinar-partner-2027-01-06",
+      "eventTitle": "Innovation Hub Webinar: Partner and Ecosystem Resources",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-01-06",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-coffee-talk-with-scori-2026-12-18",
+      "eventTitle": "Coffee Talk with SCORI and Klamath IDEA",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2026-12-18",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-pitch-please-oregon-entrepreneurs-2026-12-15",
+      "eventTitle": "Pitch, Please (Oregon Entrepreneurs Network)",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2026-12-15",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-introduction-sbir-and-sttr-2026-12-14",
+      "eventTitle": "Introduction to SBIR and STTR: From Idea to Funding Opportunity",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2026-12-14",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-write-that-business-plan-2026-12-09",
+      "eventTitle": "Write That Business Plan",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2026-12-09",
+        "category": "training"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-smart-start-online-2026-12-05",
+      "eventTitle": "Smart Start-Up (Online)",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2026-12-05",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-startup-business-essentials-build-2026-12-01",
+      "eventTitle": "Startup Business Essentials: Build Your 2027 Roadmap",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2026-12-01",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-open-lab-design-thinking-2027-01-21",
+      "eventTitle": "OPEN LAB | Design Thinking",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-21",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-ideation-open-session-2027-01-20",
+      "eventTitle": "Ideation - open session",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-20",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-million-cups-2027-01-20",
+      "eventTitle": "1 Million Cups",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-20",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-design-thinking-open-lab-2027-01-19",
+      "eventTitle": "Design thinking - open lab",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-19",
+        "category": "training"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-open-lab-design-thinking-2027-01-14",
+      "eventTitle": "OPEN LAB | Design Thinking",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-14",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-ideation-open-session-2027-01-13",
+      "eventTitle": "Ideation - open session",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-13",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-million-cups-2027-01-13",
+      "eventTitle": "1 Million Cups",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-13",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-design-thinking-open-lab-2027-01-12",
+      "eventTitle": "Design thinking - open lab",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-12",
+        "category": "training"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-open-lab-design-thinking-2027-01-07",
+      "eventTitle": "OPEN LAB | Design Thinking",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-07",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-ideation-open-session-2027-01-06",
+      "eventTitle": "Ideation - open session",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-06",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-million-cups-2027-01-06",
+      "eventTitle": "1 Million Cups",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-06",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-design-thinking-open-lab-2027-01-05",
+      "eventTitle": "Design thinking - open lab",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-05",
+        "category": "training"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-open-lab-design-thinking-2026-12-31",
+      "eventTitle": "OPEN LAB | Design Thinking",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-31",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-ideation-open-session-2026-12-30",
+      "eventTitle": "Ideation - open session",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-30",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-million-cups-2026-12-30",
+      "eventTitle": "1 Million Cups",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-30",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-design-thinking-open-lab-2026-12-29",
+      "eventTitle": "Design thinking - open lab",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-29",
+        "category": "training"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-open-lab-design-thinking-2026-12-24",
+      "eventTitle": "OPEN LAB | Design Thinking",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-24",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-ideation-open-session-2026-12-23",
+      "eventTitle": "Ideation - open session",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-23",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-million-cups-2026-12-23",
+      "eventTitle": "1 Million Cups",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-23",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-design-thinking-open-lab-2026-12-22",
+      "eventTitle": "Design thinking - open lab",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-22",
+        "category": "training"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-open-lab-design-thinking-2026-12-17",
+      "eventTitle": "OPEN LAB | Design Thinking",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-17",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-ideation-open-session-2026-12-16",
+      "eventTitle": "Ideation - open session",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-16",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-million-cups-2026-12-16",
+      "eventTitle": "1 Million Cups",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-16",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-design-thinking-open-lab-2026-12-15",
+      "eventTitle": "Design thinking - open lab",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-15",
+        "category": "training"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-prospect-enteprenurial-series-2026-12-12",
+      "eventTitle": "Prospect Enteprenurial Series",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-12",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-open-lab-design-thinking-2026-12-10",
+      "eventTitle": "OPEN LAB | Design Thinking",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-10",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-ideation-open-session-2026-12-09",
+      "eventTitle": "Ideation - open session",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-09",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-million-cups-2026-12-09",
+      "eventTitle": "1 Million Cups",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-09",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-design-thinking-open-lab-2026-12-08",
+      "eventTitle": "Design thinking - open lab",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-08",
+        "category": "training"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-open-lab-design-thinking-2026-12-03",
+      "eventTitle": "OPEN LAB | Design Thinking",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-03",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-ideation-open-session-2026-12-02",
+      "eventTitle": "Ideation - open session",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-02",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-million-cups-2026-12-02",
+      "eventTitle": "1 Million Cups",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-02",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-design-thinking-open-lab-2026-12-01",
+      "eventTitle": "Design thinking - open lab",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2026-12-01",
+        "category": "training"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-startup-coffee-meetups-2027-11-11",
+      "eventTitle": "Startup Coffee Meetups!",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2027-11-11",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-startup-coffee-meetups-2027-10-14",
+      "eventTitle": "Startup Coffee Meetups!",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2027-10-14",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-startup-coffee-meetups-2027-09-09",
+      "eventTitle": "Startup Coffee Meetups!",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2027-09-09",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-startup-coffee-meetups-2027-08-12",
+      "eventTitle": "Startup Coffee Meetups!",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2027-08-12",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-startup-coffee-meetups-2027-07-08",
+      "eventTitle": "Startup Coffee Meetups!",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2027-07-08",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-startup-coffee-meetups-2027-06-10",
+      "eventTitle": "Startup Coffee Meetups!",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2027-06-10",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-startup-coffee-meetups-2027-05-13",
+      "eventTitle": "Startup Coffee Meetups!",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2027-05-13",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-startup-coffee-meetups-2027-04-08",
+      "eventTitle": "Startup Coffee Meetups!",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2027-04-08",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-startup-coffee-meetups-2027-03-11",
+      "eventTitle": "Startup Coffee Meetups!",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2027-03-11",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-startup-coffee-meetups-2027-02-11",
+      "eventTitle": "Startup Coffee Meetups!",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2027-02-11",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-startup-coffee-meetups-2027-01-14",
+      "eventTitle": "Startup Coffee Meetups!",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2027-01-14",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-startup-coffee-meetups-2026-12-10",
+      "eventTitle": "Startup Coffee Meetups!",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2026-12-10",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-oregon-leadership-summit-2026-12-07",
+      "eventTitle": "Oregon Leadership Summit",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2026-12-07",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-three-critical-decisions-prototyping-2026-12-01",
+      "eventTitle": "Three Critical Decisions: Prototyping and Manufacturing",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2026-12-01",
+        "category": "networking"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "metro-region-innovat-office-hours-oregon-startup-2027-02-03",
+      "eventTitle": "Office Hours at Oregon Startup Center's Founder Coffee",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Metro Region Innovation Hub",
+        "date": "2027-02-03",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "metro-region-innovat-startup-cafe-2027-01-14",
+      "eventTitle": "Startup Cafe",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Metro Region Innovation Hub",
+        "date": "2027-01-14",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "economic-development-central-oregon-pubtalk-2027-11-18",
+      "eventTitle": "Central Oregon PubTalk",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Economic Development for Central Oregon (EDCO)",
+        "date": "2027-11-18",
+        "category": "networking"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "economic-development-bend-venture-conference-bvc-2027-10-14",
+      "eventTitle": "Bend Venture Conference (BVC)",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Economic Development for Central Oregon (EDCO)",
+        "date": "2027-10-14",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "economic-development-central-oregon-pubtalk-2027-09-23",
+      "eventTitle": "Central Oregon PubTalk",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Economic Development for Central Oregon (EDCO)",
+        "date": "2027-09-23",
+        "category": "networking"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "economic-development-central-oregon-pubtalk-2027-06-24",
+      "eventTitle": "Central Oregon PubTalk",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Economic Development for Central Oregon (EDCO)",
+        "date": "2027-06-24",
+        "category": "networking"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "economic-development-central-oregon-pubtalk-2027-05-27",
+      "eventTitle": "Central Oregon PubTalk",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Economic Development for Central Oregon (EDCO)",
+        "date": "2027-05-27",
+        "category": "networking"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "economic-development-central-oregon-pubtalk-2027-04-22",
+      "eventTitle": "Central Oregon PubTalk",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Economic Development for Central Oregon (EDCO)",
+        "date": "2027-04-22",
+        "category": "networking"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "economic-development-sled-annual-luncheon-2027-2027-04-13",
+      "eventTitle": "SLED Annual Luncheon 2027",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Economic Development for Central Oregon (EDCO)",
+        "date": "2027-04-13",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "economic-development-redi-annual-luncheon-2027-04-07",
+      "eventTitle": "REDI Annual Luncheon",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Economic Development for Central Oregon (EDCO)",
+        "date": "2027-04-07",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "economic-development-central-oregon-pubtalk-2027-03-18",
+      "eventTitle": "Central Oregon PubTalk",
+      "timestamp": "2026-12-02T20:53:18.378Z",
+      "details": {
+        "organizer": "Economic Development for Central Oregon (EDCO)",
+        "date": "2027-03-18",
+        "category": "networking"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
       "eventId": "economic-development-central-oregon-pubtalk-2027-02-25",
       "eventTitle": "Central Oregon PubTalk",
       "timestamp": "2026-12-02T20:17:56.717Z",
