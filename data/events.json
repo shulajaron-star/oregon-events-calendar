@@ -651,6 +651,28 @@
       "status": "confirmed",
       "first_seen": "2026-11-24",
       "last_verified": "2026-11-24"
+    },
+    {
+      "id": "oregon-life-sciences-oregon-pavilion-bio-2027-2027-06-10",
+      "title": "Oregon Pavilion @ BIO 2027",
+      "organizer": "Oregon Life Sciences (OLS)",
+      "co_hosts": [],
+      "start": "2027-06-10T00:00:00-07:00",
+      "end": null,
+      "format": "in_person",
+      "venue": null,
+      "city": null,
+      "region": "Statewide/Virtual",
+      "categories": [
+        "life_science"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.oregonlifesciences.org/events/oregon-pavilion--bio-2027",
+      "source_url": "https://oregonlifesciences.org/events",
+      "summary": "Oregon Pavilion @ BIO 2027",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
     }
   ]
 }
