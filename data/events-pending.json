@@ -23,28 +23,6 @@
       "last_verified": "2026-12-01"
     },
     {
-      "id": "oregon-life-sciences-iso-13485-2016-internal-2027-02-08",
-      "title": "ISO 13485:2016 Internal Auditor Training",
-      "organizer": "Oregon Life Sciences (OLS)",
-      "co_hosts": [],
-      "start": "2027-02-08T00:00:00-08:00",
-      "end": null,
-      "format": "in_person",
-      "venue": null,
-      "city": null,
-      "region": "Statewide/Virtual",
-      "categories": [
-        "training"
-      ],
-      "cost": "unknown",
-      "registration_url": "https://www.oregonlifesciences.org/events/iso-13485-2026",
-      "source_url": "https://oregonlifesciences.org/events",
-      "summary": "ISO 13485:2016 Internal Auditor Training",
-      "status": "confirmed",
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
-    },
-    {
       "id": "oregon-life-sciences-advanced-manufacturing-lean-six-2027-03-04",
       "title": "Advanced Manufacturing: Lean Six Sigma Green Belt Training",
       "organizer": "Oregon Life Sciences (OLS)",
