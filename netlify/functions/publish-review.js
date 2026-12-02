@@ -90,6 +90,8 @@ async function publishOnce(approve, reject) {
       first_seen: ev.first_seen || day,
       last_verified: day
     };
+    // "Time TBD" only applies to a date-only start, and is left off when false
+    if (newEvent.time_tbd !== true || !newEvent.start.includes('T00:00:00')) delete newEvent.time_tbd;
     removeFromPending.add(originalId || ev.id);
     if (eventsJson.events.some(e => e.id === newEvent.id)) {
       skipped.push({ id: newEvent.id, title: newEvent.title, reason: 'already on the calendar' });

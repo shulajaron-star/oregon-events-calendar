@@ -544,6 +544,18 @@
     .decision-approve .decision-badge { background: var(--success); color: white; }
     .decision-reject .decision-badge { background: var(--danger); color: white; }
     .btn.is-selected { box-shadow: inset 0 0 0 2px rgba(0,0,0,0.35); }
+    .tbd-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin-left: auto;
+      font-size: 0.9rem;
+      cursor: pointer;
+      padding: 0.25rem 0.6rem;
+      border: 1px solid var(--border);
+      border-radius: 0.25rem;
+      background: white;
+    }
   </style>
 </head>
 <body>
@@ -1226,7 +1238,7 @@
         month: 'short',
         day: 'numeric'
       });
-      const formattedTime = event.start.includes('T00:00:00') ? 'All day' :
+      const formattedTime = event.time_tbd ? 'Time TBD' : event.start.includes('T00:00:00') ? 'All day' :
         eventDate.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
 
       const decision = reviewState.decisions[event._origId] || '';
@@ -1296,6 +1308,11 @@
               ✏️ Edit
             </button>
             ${decision ? `<button class="btn btn-sm btn-secondary" onclick="setDecision(${idx}, '')">Undo choice</button>` : ''}
+            ${event.start.includes('T00:00:00') ? `
+            <label class="tbd-toggle" title="Shows &quot;Time TBD&quot; on the calendar, and the weekly harvest looks for the time">
+              <input type="checkbox" ${event.time_tbd ? 'checked' : ''} onchange="setTimeTbd(${idx}, this.checked)">
+              Time not announced yet
+            </label>` : ''}
           </div>
 
           <div id="pending-edit-${idx}" class="edit-form" style="display: none;">
@@ -1425,6 +1442,18 @@
       updateReviewBar();
     }
 
+    function setTimeTbd(idx, checked) {
+      const ev = pendingItems.events[idx];
+      if (!ev) return;
+      if (checked) ev.time_tbd = true;
+      else delete ev.time_tbd;
+      const { _origId, ...clean } = ev;
+      reviewState.edits[_origId] = clean;
+      saveReviewState();
+      const card = document.getElementById(`pending-card-${idx}`);
+      if (card) card.outerHTML = renderPendingEvent(ev, idx);
+    }
+
     function reviewCounts() {
       let approve = 0, reject = 0;
       for (const ev of pendingItems.events) {
@@ -1446,7 +1475,8 @@
       const btn = document.getElementById('publish-decisions-btn');
       if (!btn.dataset.busy) {
         btn.disabled = c.approve + c.reject === 0;
-        btn.textContent = c.approve + c.reject ? `Publish ${c.approve + c.reject} decisions` : 'Publish decisions';
+        const n = c.approve + c.reject;
+        btn.textContent = n ? `Publish ${n} decision${n === 1 ? '' : 's'}` : 'Publish decisions';
       }
     }
 
@@ -1570,6 +1600,8 @@
         categories,
         summary: get('summary')
       });
+      // Entering a start time means the time is no longer to be announced
+      if (time) delete ev.time_tbd;
       // The id includes the date, so rebuild it in case the date or title changed
       ev.id = generateEventId(ev.organizer, ev.title, date);
 
@@ -1850,7 +1882,7 @@
         month: 'short',
         day: 'numeric'
       });
-      const formattedTime = event.start.includes('T00:00:00') ? 'All day' :
+      const formattedTime = event.time_tbd ? 'Time TBD' : event.start.includes('T00:00:00') ? 'All day' :
         eventDate.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
 
       return `
