@@ -31,6 +31,14 @@
       "start": "2027-03-04T00:00:00-08:00",
       "organizer": "Oregon Life Sciences (OLS)",
       "rejected_on": "2026-12-02"
+    },
+    {
+      "id": "economic-development-2027-prineville-crook-county-2027-03-04",
+      "key": "2027 prineville crook county annual luncheon@2027-03-04",
+      "title": "2027 Prineville/Crook County Annual Luncheon",
+      "start": "2027-03-04T00:00:00-08:00",
+      "organizer": "Economic Development for Central Oregon (EDCO)",
+      "rejected_on": "2026-12-02"
     }
   ]
 }
