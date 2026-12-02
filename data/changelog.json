@@ -2,6 +2,18 @@
   "changes": [
     {
       "action": "added",
+      "eventId": "oregon-life-sciences-oregon-pavilion-bio-2027-2027-06-10",
+      "eventTitle": "Oregon Pavilion @ BIO 2027",
+      "timestamp": "2026-12-02T20:05:11.502Z",
+      "details": {
+        "organizer": "Oregon Life Sciences (OLS)",
+        "date": "2027-06-10",
+        "category": "life_science"
+      },
+      "note": "Approved via admin interface"
+    },
+    {
+      "action": "added",
       "eventId": "oregon-startup-cente-westside-founder-coffee-june-2027-06-02",
       "eventTitle": "Westside Founder Coffee - June 2027",
       "timestamp": "2026-11-24T20:16:05.067Z",
