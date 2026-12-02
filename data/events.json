@@ -491,6 +491,28 @@
       "last_verified": "2026-11-24"
     },
     {
+      "id": "economic-development-central-oregon-pubtalk-2027-01-28",
+      "title": "Central Oregon PubTalk",
+      "organizer": "Economic Development for Central Oregon (EDCO)",
+      "co_hosts": [],
+      "start": "2027-01-28T00:00:00-08:00",
+      "end": null,
+      "format": "in_person",
+      "venue": "Bend",
+      "city": "Bend",
+      "region": "Central Oregon",
+      "categories": [
+        "networking"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.edcoinfo.com/events",
+      "source_url": "https://www.edcoinfo.com/events",
+      "summary": "Event from Economic Development for Central Oregon (EDCO) in Bend. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
       "id": "oregon-startup-cente-westside-founder-coffee-february-2027-02-03",
       "title": "Westside Founder Coffee - February 2027",
       "organizer": "Oregon Startup Center",
