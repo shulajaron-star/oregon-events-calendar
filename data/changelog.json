@@ -2,6 +2,18 @@
   "changes": [
     {
       "action": "added",
+      "eventId": "economic-development-redi-annual-investor-social-2027-01-13",
+      "eventTitle": "REDI Annual Investor Social",
+      "timestamp": "2026-12-02T20:06:12.154Z",
+      "details": {
+        "organizer": "Economic Development for Central Oregon (EDCO)",
+        "date": "2027-01-13",
+        "category": "investor"
+      },
+      "note": "Approved via admin interface"
+    },
+    {
+      "action": "added",
       "eventId": "oregon-life-sciences-oregon-pavilion-bio-2027-2027-06-10",
       "eventTitle": "Oregon Pavilion @ BIO 2027",
       "timestamp": "2026-12-02T20:05:11.502Z",
