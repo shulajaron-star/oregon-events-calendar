@@ -1,5 +1,6 @@
 // Secure admin authentication via Netlify Function
 // Password is stored in environment variable, never sent to browser
+const { issueToken } = require('./_shared/auth');
 
 exports.handler = async (event, context) => {
   // Only allow POST requests
@@ -26,8 +27,8 @@ exports.handler = async (event, context) => {
 
     // Check password
     if (password === ADMIN_PASSWORD) {
-      // Generate a simple session token (in production, use JWT or similar)
-      const sessionToken = Buffer.from(`${Date.now()}-${Math.random()}`).toString('base64');
+      // Signed token that the other admin functions check (valid 12 hours)
+      const sessionToken = issueToken();
 
       return {
         statusCode: 200,

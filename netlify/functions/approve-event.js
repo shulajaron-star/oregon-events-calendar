@@ -1,3 +1,4 @@
+const { requireAdmin } = require('./_shared/auth');
 // This function approves an event suggestion by:
 // 1. Reading current events.json from GitHub
 // 2. Adding the new event
@@ -14,6 +15,8 @@ exports.handler = async (event, context) => {
       body: JSON.stringify({ error: 'Method not allowed' })
     };
   }
+  const denied = requireAdmin(event);
+  if (denied) return denied;
 
   try {
     const { eventData, submissionId, fullEvent } = JSON.parse(event.body);
