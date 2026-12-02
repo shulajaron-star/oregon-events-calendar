@@ -63,6 +63,46 @@
       "start": "2026-12-08T16:30:00-08:00",
       "organizer": "Klamath & Lake Counties Innovation Hub",
       "rejected_on": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-oversight-advisory-committee-meeting-2027-02-01",
+      "key": "oversight advisory committee meeting@2027-02-01",
+      "title": "Oversight & Advisory Committee Meeting",
+      "start": "2027-02-01T16:00:00-08:00",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "rejected_on": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-sector-roundtable-klamath-falls-2027-03-10",
+      "key": "sector roundtable klamath falls@2027-03-10",
+      "title": "Sector Roundtable (Klamath Falls)",
+      "start": "2027-03-10T16:00:00-08:00",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "rejected_on": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-sector-roundtable-and-networking-2027-04-06",
+      "key": "sector roundtable and networking hour lakeview@2027-04-06",
+      "title": "Sector Roundtable and Networking Hour (Lakeview)",
+      "start": "2027-04-06T16:00:00-07:00",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "rejected_on": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-oversight-advisory-committee-meeting-2027-05-03",
+      "key": "oversight advisory committee meeting@2027-05-03",
+      "title": "Oversight & Advisory Committee Meeting",
+      "start": "2027-05-03T16:00:00-07:00",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "rejected_on": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-innovation-hub-webinar-partner-2027-05-20",
+      "key": "innovation hub webinar partner resources and the year in review@2027-05-20",
+      "title": "Innovation Hub Webinar: Partner Resources and the Year in Review",
+      "start": "2027-05-20T12:00:00-07:00",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "rejected_on": "2026-12-02"
     }
   ]
 }

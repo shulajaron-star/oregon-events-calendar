@@ -902,6 +902,29 @@
       "last_verified": "2026-12-02"
     },
     {
+      "id": "rain-regional-accele-veneta-entrepreneur-coffee-meetup-2026-12-18",
+      "title": "Veneta Entrepreneur Coffee Meetup",
+      "organizer": "RAIN (Regional Accelerator & Innovation Network)",
+      "co_hosts": [],
+      "start": "2026-12-18T11:30:00-08:00",
+      "end": "2026-12-18T13:00:00-08:00",
+      "format": "in_person",
+      "venue": "Cup of Joe",
+      "city": "88267",
+      "region": "Statewide/Virtual",
+      "categories": [
+        "startup",
+        "networking"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://raincatalysts.org/event/veneta-entrepreneur-coffee-meetup-2/",
+      "source_url": "https://raincatalysts.org/events/?ical=1",
+      "summary": "Need some time to devote to getting a project done for your business? Want others to be present to help hold you accountable? This is the time for that! Whether you’re just starting out or looking to...",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
       "id": "rain-florence-coffee-old-town-2026-12-18",
       "title": "Florence: Coffee and Connection",
       "organizer": "RAIN",
@@ -1354,6 +1377,28 @@
       "last_verified": "2026-12-02"
     },
     {
+      "id": "klamath-lake-countie-planning-your-business-transition-2027-01-13",
+      "title": "Planning Your Business Transition",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-01-13T12:00:00-08:00",
+      "end": "2027-01-13T13:00:00-08:00",
+      "format": "virtual",
+      "venue": "Online",
+      "city": null,
+      "region": "Statewide/Virtual",
+      "categories": [
+        "startup"
+      ],
+      "cost": "paid",
+      "registration_url": "https://clients.oregonsbdc.org/Events.aspx?mode=4&area=Ashland&zip=&miles=25&center=2170&topicnum=0&format=0&days=365&lang=0&sort=M&layout=0",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Partner Event from Klamath & Lake Counties Innovation Hub, online. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
       "id": "metro-region-innovat-startup-cafe-2027-01-14",
       "title": "Startup Cafe",
       "organizer": "Metro Region Innovation Hub",
@@ -1489,6 +1534,28 @@
       "last_verified": "2026-12-02"
     },
     {
+      "id": "klamath-lake-countie-catalyze-klamath-team-formation-2027-01-20",
+      "title": "Catalyze Klamath: Team Formation",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-01-20T17:00:00-08:00",
+      "end": "2027-01-20T18:00:00-08:00",
+      "format": "in_person",
+      "venue": "Oregon Tech, CEET 208, Klamath Falls",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.oit.edu/catalyze",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Competition from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
       "id": "southern-oregon-inno-open-lab-design-thinking-2027-01-21",
       "title": "OPEN LAB | Design Thinking",
       "organizer": "Southern Oregon Innovation Hub",
@@ -1507,6 +1574,96 @@
       "registration_url": "https://southernoregoninnovationhub.org/event/open-lab-design-thinking/2027-01-21/",
       "source_url": "https://southernoregoninnovationhub.org/events/",
       "summary": "Event from Southern Oregon Innovation Hub in Grants Pass. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-coffee-talk-with-scori-2027-01-22",
+      "title": "Coffee Talk with SCORI and Klamath IDEA",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-01-22T08:00:00-08:00",
+      "end": "2027-01-22T09:30:00-08:00",
+      "format": "in_person",
+      "venue": "A Klamath Falls coffee shop, announced by Klamath IDEA",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup",
+        "networking"
+      ],
+      "cost": "free",
+      "registration_url": "https://www.klamathidea.org/event/coffee-talk-with-scori-and-klamath-idea-2/",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Networking from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-omic-interactive-insights-session-2027-01-26",
+      "title": "OMIC R&D Interactive Insights Session: Klamath Falls",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-01-26T14:00:00-08:00",
+      "end": "2027-01-26T15:30:00-08:00",
+      "format": "in_person",
+      "venue": "On The Verge, 110 N 7th Street, Klamath Falls, OR",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup",
+        "networking"
+      ],
+      "cost": "free",
+      "registration_url": "https://oen.app.neoncrm.com/event-detail?event=772&from=list",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Partner Event from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-talk-2027-01-26",
+      "title": "AI Talk",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-01-26T16:30:00-08:00",
+      "end": "2027-01-26T18:00:00-08:00",
+      "format": "in_person",
+      "venue": "Gaucho Lounge, 1038 Main Street, Klamath Falls, OR 97601",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/contact",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Community from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-2027-klamath-county-economic-2027-01-27",
+      "title": "2027 Klamath County Economic Summit",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-01-27T08:00:00-08:00",
+      "end": "2027-01-27T12:00:00-08:00",
+      "format": "in_person",
+      "venue": "Ross Ragland Theater, 218 N 7th Street, Klamath Falls, OR",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "conference"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.chooseklamath.com/event/2027-economic-summit/",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Summit from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-02"
@@ -1581,6 +1738,73 @@
       "last_verified": "2026-12-02"
     },
     {
+      "id": "klamath-lake-countie-founder-skills-series-2027-02-04",
+      "title": "Founder Skills Series",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-02-04T17:30:00-08:00",
+      "end": "2027-02-04T19:00:00-08:00",
+      "format": "in_person",
+      "venue": "Oregon Tech, CEET 125, 3201 Campus Drive, Klamath Falls",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/get-started",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Workshop from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-02-05",
+      "title": "Accelerate Biotech Happy Hour",
+      "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+      "co_hosts": [],
+      "start": "2027-02-04T17:30:00-08:00",
+      "end": "2027-02-04T19:00:00-08:00",
+      "format": "in_person",
+      "venue": "Oregon Bioscience Incubator",
+      "city": "Portland",
+      "region": "Portland Metro",
+      "categories": [
+        "life_science"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.otradi.org/event/accelerate-biotech-happy-hour-12/",
+      "source_url": "https://www.otradi.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "summary": "Details coming soon…...",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-capital-readiness-session-2027-02-10",
+      "title": "Capital Readiness Session",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-02-10T17:30:00-08:00",
+      "end": "2027-02-10T19:00:00-08:00",
+      "format": "in_person",
+      "venue": "Klamath Falls. Venue to be announced.",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup",
+        "investor"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/contact",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Workshop from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
       "id": "economic-development-edco-annual-luncheon-2027-02-11",
       "title": "EDCO Annual Luncheon",
       "organizer": "Economic Development for Central Oregon (EDCO)",
@@ -1628,6 +1852,116 @@
       "last_verified": "2026-12-02"
     },
     {
+      "id": "klamath-lake-countie-founder-skills-series-2027-02-11",
+      "title": "Founder Skills Series",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-02-11T17:30:00-08:00",
+      "end": "2027-02-11T19:00:00-08:00",
+      "format": "in_person",
+      "venue": "Oregon Tech, CEET 125, 3201 Campus Drive, Klamath Falls",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/get-started",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Workshop from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-quarterly-innovation-meeting-klamath-2027-02-16",
+      "title": "Quarterly Innovation Meeting (Klamath Falls)",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-02-16T16:00:00-08:00",
+      "end": "2027-02-16T17:30:00-08:00",
+      "format": "in_person",
+      "venue": "Gaucho Lounge, 1038 Main Street, Klamath Falls, OR 97601",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/contact",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Innovation Meeting from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "otradi-oregon-transl-virtual-lunch-learn-how-2027-02-17",
+      "title": "Virtual Lunch & Learn: How to Communicate Value Without Sounding Salesy",
+      "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+      "co_hosts": [],
+      "start": "2027-02-17T12:00:00-08:00",
+      "end": "2027-02-17T13:00:00-08:00",
+      "format": "in_person",
+      "venue": "OR",
+      "city": null,
+      "region": "Statewide/Virtual",
+      "categories": [
+        "training"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.otradi.org/event/virtual-lunch-learn-how-to-communicate-value-without-sounding-salesy/",
+      "source_url": "https://www.otradi.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "summary": "Details coming soon…...",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-founder-skills-series-2027-02-18",
+      "title": "Founder Skills Series",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-02-18T17:30:00-08:00",
+      "end": "2027-02-18T19:00:00-08:00",
+      "format": "in_person",
+      "venue": "Oregon Tech, CEET 125, 3201 Campus Drive, Klamath Falls",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/get-started",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Workshop from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-talk-2027-02-23",
+      "title": "AI Talk",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-02-23T16:30:00-08:00",
+      "end": "2027-02-23T18:00:00-08:00",
+      "format": "in_person",
+      "venue": "Gaucho Lounge, 1038 Main Street, Klamath Falls, OR 97601",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/contact",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Community from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
       "id": "economic-development-central-oregon-pubtalk-2027-02-25",
       "title": "Central Oregon PubTalk",
       "organizer": "Economic Development for Central Oregon (EDCO)",
@@ -1645,6 +1979,100 @@
       "registration_url": "https://www.edcoinfo.com/events",
       "source_url": "https://www.edcoinfo.com/events",
       "summary": "Event from Economic Development for Central Oregon (EDCO) in Bend. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02",
+      "time_tbd": true
+    },
+    {
+      "id": "klamath-lake-countie-innovation-hub-webinar-mentors-2027-02-25",
+      "title": "Innovation Hub Webinar: Mentors and Technical Assistance",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-02-25T12:00:00-08:00",
+      "end": "2027-02-25T13:00:00-08:00",
+      "format": "virtual",
+      "venue": "Online",
+      "city": null,
+      "region": "Statewide/Virtual",
+      "categories": [
+        "startup",
+        "training"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/contact",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Webinar from Klamath & Lake Counties Innovation Hub, online. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-founder-skills-series-2027-02-25",
+      "title": "Founder Skills Series",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-02-25T17:30:00-08:00",
+      "end": "2027-02-25T19:00:00-08:00",
+      "format": "in_person",
+      "venue": "Oregon Tech, CEET 125, 3201 Campus Drive, Klamath Falls",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/get-started",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Workshop from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-coffee-talk-with-scori-2027-02-26",
+      "title": "Coffee Talk with SCORI and Klamath IDEA",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-02-26T08:00:00-08:00",
+      "end": "2027-02-26T09:30:00-08:00",
+      "format": "in_person",
+      "venue": "A Klamath Falls coffee shop, announced by Klamath IDEA",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup",
+        "networking"
+      ],
+      "cost": "free",
+      "registration_url": "https://www.klamathidea.org/event/coffee-talk-with-scori-and-klamath-idea-2/",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Networking from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-angel-oregon-2027-entrepreneur-2027-03-02",
+      "title": "Angel Oregon 2027: Entrepreneur Registration",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-03-02T00:00:00-08:00",
+      "end": null,
+      "format": "in_person",
+      "venue": "Registration windows open through April 1",
+      "city": null,
+      "region": "Southern Oregon",
+      "categories": [
+        "life_science",
+        "startup",
+        "investor",
+        "networking"
+      ],
+      "cost": "paid",
+      "registration_url": "https://oen.app.neoncrm.com/event-detail?event=822&from=list",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Partner Event from Klamath & Lake Counties Innovation Hub. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-02",
@@ -1674,6 +2102,51 @@
       "last_verified": "2026-11-24"
     },
     {
+      "id": "klamath-lake-countie-founder-skills-series-2027-03-02",
+      "title": "Founder Skills Series",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-03-02T17:30:00-08:00",
+      "end": "2027-03-02T19:00:00-08:00",
+      "format": "in_person",
+      "venue": "Oregon Tech, CEET 125, 3201 Campus Drive, Klamath Falls",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/get-started",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Workshop from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-catalyze-klamath-shark-tech-2027-03-03",
+      "title": "Catalyze Klamath: Shark Tech Venture Pitch Contest",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-03-03T00:00:00-08:00",
+      "end": null,
+      "format": "in_person",
+      "venue": "Time to be announced",
+      "city": null,
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.oit.edu/catalyze",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Competition from Klamath & Lake Counties Innovation Hub. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02",
+      "time_tbd": true
+    },
+    {
       "id": "cascades-west-innova-startup-coffee-meetups-2027-03-11",
       "title": "Startup Coffee Meetups!",
       "organizer": "Cascades West Innovation Hub",
@@ -1692,6 +2165,50 @@
       "registration_url": "https://innovatecascadeswest.org/#event-calendar",
       "source_url": "https://innovatecascadeswest.org/#event-calendar",
       "summary": "Event from Cascades West Innovation Hub in Eugene. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-founder-skills-series-2027-03-11",
+      "title": "Founder Skills Series",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-03-11T17:30:00-08:00",
+      "end": "2027-03-11T19:00:00-08:00",
+      "format": "in_person",
+      "venue": "Oregon Tech, CEET 125, 3201 Campus Drive, Klamath Falls",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/get-started",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Workshop from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "otradi-oregon-transl-think-drink-trivia-night-2027-03-12",
+      "title": "Think & Drink Trivia Night",
+      "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+      "co_hosts": [],
+      "start": "2027-03-11T17:30:00-08:00",
+      "end": "2027-03-11T19:30:00-08:00",
+      "format": "in_person",
+      "venue": "Oregon Bioscience Incubator",
+      "city": "Portland",
+      "region": "Portland Metro",
+      "categories": [
+        "networking"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.otradi.org/event/think-drink-trivia-night-6/",
+      "source_url": "https://www.otradi.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "summary": "Details coming soon…...",
       "status": "confirmed",
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-02"
@@ -1718,6 +2235,73 @@
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-02",
       "time_tbd": true
+    },
+    {
+      "id": "klamath-lake-countie-coffee-talk-with-scori-2027-03-26",
+      "title": "Coffee Talk with SCORI and Klamath IDEA",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-03-26T08:00:00-07:00",
+      "end": "2027-03-26T09:30:00-07:00",
+      "format": "in_person",
+      "venue": "A Klamath Falls coffee shop, announced by Klamath IDEA",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup",
+        "networking"
+      ],
+      "cost": "free",
+      "registration_url": "https://www.klamathidea.org/event/coffee-talk-with-scori-and-klamath-idea-2/",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Networking from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-talk-2027-03-30",
+      "title": "AI Talk",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-03-30T16:30:00-07:00",
+      "end": "2027-03-30T18:00:00-07:00",
+      "format": "in_person",
+      "venue": "Gaucho Lounge, 1038 Main Street, Klamath Falls, OR 97601",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/contact",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Community from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-04-02",
+      "title": "Accelerate Biotech Happy Hour",
+      "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+      "co_hosts": [],
+      "start": "2027-04-01T17:30:00-07:00",
+      "end": "2027-04-01T19:00:00-07:00",
+      "format": "in_person",
+      "venue": "Oregon Bioscience Incubator",
+      "city": "Portland",
+      "region": "Portland Metro",
+      "categories": [
+        "life_science"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.otradi.org/event/accelerate-biotech-happy-hour-13/",
+      "source_url": "https://www.otradi.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "summary": "Details coming soon…...",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
     },
     {
       "id": "economic-development-redi-annual-luncheon-2027-04-07",
@@ -1813,6 +2397,29 @@
       "last_verified": "2026-12-02"
     },
     {
+      "id": "klamath-lake-countie-innovation-hub-webinar-entrepreneur-2027-04-08",
+      "title": "Innovation Hub Webinar: Entrepreneur Success Stories",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-04-08T12:00:00-07:00",
+      "end": "2027-04-08T13:00:00-07:00",
+      "format": "virtual",
+      "venue": "Online",
+      "city": null,
+      "region": "Statewide/Virtual",
+      "categories": [
+        "startup",
+        "training"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/contact",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Webinar from Klamath & Lake Counties Innovation Hub, online. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
       "id": "economic-development-sled-annual-luncheon-2027-2027-04-13",
       "title": "SLED Annual Luncheon 2027",
       "organizer": "Economic Development for Central Oregon (EDCO)",
@@ -1834,6 +2441,29 @@
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-02",
       "review_reason": "General business event from a regional development council; check it has a startup or innovation angle.",
+      "time_tbd": true
+    },
+    {
+      "id": "klamath-lake-countie-catalyze-klamath-final-competition-2027-04-15",
+      "title": "Catalyze Klamath Final Competition",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-04-15T00:00:00-07:00",
+      "end": null,
+      "format": "in_person",
+      "venue": "Time to be announced",
+      "city": null,
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.oit.edu/catalyze",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Competition from Klamath & Lake Counties Innovation Hub. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02",
       "time_tbd": true
     },
     {
@@ -1877,6 +2507,143 @@
       "registration_url": "https://www.edcoinfo.com/events",
       "source_url": "https://www.edcoinfo.com/events",
       "summary": "Event from Economic Development for Central Oregon (EDCO) in Bend. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02",
+      "time_tbd": true
+    },
+    {
+      "id": "otradi-oregon-transl-virtual-lunch-learn-topic-2027-04-22",
+      "title": "Virtual Lunch & Learn: Topic TBD",
+      "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+      "co_hosts": [],
+      "start": "2027-04-22T12:00:00-07:00",
+      "end": "2027-04-22T13:00:00-07:00",
+      "format": "in_person",
+      "venue": "OR",
+      "city": null,
+      "region": "Statewide/Virtual",
+      "categories": [
+        "training"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.otradi.org/event/virtual-lunch-learn-topic-tbd/",
+      "source_url": "https://www.otradi.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "summary": "Details coming soon…...",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-coffee-talk-with-scori-2027-04-23",
+      "title": "Coffee Talk with SCORI and Klamath IDEA",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-04-23T08:00:00-07:00",
+      "end": "2027-04-23T09:30:00-07:00",
+      "format": "in_person",
+      "venue": "A Klamath Falls coffee shop, announced by Klamath IDEA",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup",
+        "networking"
+      ],
+      "cost": "free",
+      "registration_url": "https://www.klamathidea.org/event/coffee-talk-with-scori-and-klamath-idea-2/",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Networking from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-talk-2027-04-27",
+      "title": "AI Talk",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-04-27T16:30:00-07:00",
+      "end": "2027-04-27T18:00:00-07:00",
+      "format": "in_person",
+      "venue": "Gaucho Lounge, 1038 Main Street, Klamath Falls, OR 97601",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/contact",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Community from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-capital-readiness-session-2027-05-05",
+      "title": "Capital Readiness Session",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-05-05T17:30:00-07:00",
+      "end": "2027-05-05T19:00:00-07:00",
+      "format": "in_person",
+      "venue": "Klamath Falls. Venue to be announced.",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup",
+        "investor"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/contact",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Workshop from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-05-07",
+      "title": "Accelerate Biotech Happy Hour",
+      "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+      "co_hosts": [],
+      "start": "2027-05-06T17:30:00-07:00",
+      "end": "2027-05-06T19:00:00-07:00",
+      "format": "in_person",
+      "venue": "OR",
+      "city": null,
+      "region": "Statewide/Virtual",
+      "categories": [
+        "life_science"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.otradi.org/event/accelerate-biotech-happy-hour-14/",
+      "source_url": "https://www.otradi.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "summary": "Details coming soon…...",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-oregon-innovation-showcase-2027-2027-05-10",
+      "title": "Oregon Innovation Showcase 2027",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-05-10T00:00:00-07:00",
+      "end": null,
+      "format": "in_person",
+      "venue": "May 10 and 11",
+      "city": null,
+      "region": "Southern Oregon",
+      "categories": [
+        "startup",
+        "investor",
+        "conference"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.oregoninnovationshowcase.org/2027/event-details",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Partner Event from Klamath & Lake Counties Innovation Hub. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-02",
@@ -1954,6 +2721,73 @@
       "last_verified": "2026-12-02"
     },
     {
+      "id": "klamath-lake-countie-quarterly-innovation-meeting-and-2027-05-13",
+      "title": "Quarterly Innovation Meeting and Year End Showcase (Lakeview)",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-05-13T16:00:00-07:00",
+      "end": "2027-05-13T18:00:00-07:00",
+      "format": "in_person",
+      "venue": "Lakeview, OR. Venue to be announced.",
+      "city": "Lakeview",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup",
+        "conference"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/contact",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Innovation Meeting from Klamath & Lake Counties Innovation Hub in Lakeview. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "otradi-oregon-transl-virtual-lunch-learn-topic-2027-05-20",
+      "title": "Virtual Lunch & Learn: Topic TBD",
+      "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+      "co_hosts": [],
+      "start": "2027-05-20T12:00:00-07:00",
+      "end": "2027-05-20T13:00:00-07:00",
+      "format": "in_person",
+      "venue": "OR",
+      "city": null,
+      "region": "Statewide/Virtual",
+      "categories": [
+        "training"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.otradi.org/event/virtual-lunch-learn-topic-tbd-2/",
+      "source_url": "https://www.otradi.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "summary": "Details coming soon…...",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "klamath-lake-countie-talk-2027-05-25",
+      "title": "AI Talk",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-05-25T16:30:00-07:00",
+      "end": "2027-05-25T18:00:00-07:00",
+      "format": "in_person",
+      "venue": "Gaucho Lounge, 1038 Main Street, Klamath Falls, OR 97601",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/contact",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Community from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
       "id": "economic-development-central-oregon-pubtalk-2027-05-27",
       "title": "Central Oregon PubTalk",
       "organizer": "Economic Development for Central Oregon (EDCO)",
@@ -1977,6 +2811,29 @@
       "time_tbd": true
     },
     {
+      "id": "klamath-lake-countie-coffee-talk-with-scori-2027-05-28",
+      "title": "Coffee Talk with SCORI and Klamath IDEA",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-05-28T08:00:00-07:00",
+      "end": "2027-05-28T09:30:00-07:00",
+      "format": "in_person",
+      "venue": "A Klamath Falls coffee shop, announced by Klamath IDEA",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup",
+        "networking"
+      ],
+      "cost": "free",
+      "registration_url": "https://www.klamathidea.org/event/coffee-talk-with-scori-and-klamath-idea-2/",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Networking from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
       "id": "oregon-startup-cente-westside-founder-coffee-june-2027-06-02",
       "title": "Westside Founder Coffee - June 2027",
       "organizer": "Oregon Startup Center",
@@ -1998,6 +2855,28 @@
       "status": "confirmed",
       "first_seen": "2026-11-24",
       "last_verified": "2026-11-24"
+    },
+    {
+      "id": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-06-04",
+      "title": "Accelerate Biotech Happy Hour",
+      "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+      "co_hosts": [],
+      "start": "2027-06-03T17:30:00-07:00",
+      "end": "2027-06-03T19:00:00-07:00",
+      "format": "in_person",
+      "venue": "Oregon Bioscience Incubator",
+      "city": "Portland",
+      "region": "Portland Metro",
+      "categories": [
+        "life_science"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.otradi.org/event/accelerate-biotech-happy-hour-15/",
+      "source_url": "https://www.otradi.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "summary": "Details coming soon…...",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
     },
     {
       "id": "oregon-life-sciences-oregon-pavilion-bio-2027-2027-06-10",
@@ -2046,6 +2925,28 @@
       "last_verified": "2026-12-02"
     },
     {
+      "id": "klamath-lake-countie-talk-2027-06-22",
+      "title": "AI Talk",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-06-22T16:30:00-07:00",
+      "end": "2027-06-22T18:00:00-07:00",
+      "format": "in_person",
+      "venue": "Gaucho Lounge, 1038 Main Street, Klamath Falls, OR 97601",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.innovationhub.solutions/contact",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Community from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
       "id": "economic-development-central-oregon-pubtalk-2027-06-24",
       "title": "Central Oregon PubTalk",
       "organizer": "Economic Development for Central Oregon (EDCO)",
@@ -2069,6 +2970,29 @@
       "time_tbd": true
     },
     {
+      "id": "klamath-lake-countie-coffee-talk-with-scori-2027-06-25",
+      "title": "Coffee Talk with SCORI and Klamath IDEA",
+      "organizer": "Klamath & Lake Counties Innovation Hub",
+      "co_hosts": [],
+      "start": "2027-06-25T08:00:00-07:00",
+      "end": "2027-06-25T09:30:00-07:00",
+      "format": "in_person",
+      "venue": "A Klamath Falls coffee shop, announced by Klamath IDEA",
+      "city": "Klamath Falls",
+      "region": "Southern Oregon",
+      "categories": [
+        "startup",
+        "networking"
+      ],
+      "cost": "free",
+      "registration_url": "https://www.klamathidea.org/event/coffee-talk-with-scori-and-klamath-idea-2/",
+      "source_url": "https://www.innovationhub.solutions/resources/events",
+      "summary": "Networking from Klamath & Lake Counties Innovation Hub in Klamath Falls. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
       "id": "cascades-west-innova-startup-coffee-meetups-2027-07-08",
       "title": "Startup Coffee Meetups!",
       "organizer": "Cascades West Innovation Hub",
@@ -2087,6 +3011,50 @@
       "registration_url": "https://innovatecascadeswest.org/#event-calendar",
       "source_url": "https://innovatecascadeswest.org/#event-calendar",
       "summary": "Event from Cascades West Innovation Hub in Eugene. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "otradi-oregon-transl-think-drink-trivia-night-2027-07-09",
+      "title": "Think & Drink Trivia Night",
+      "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+      "co_hosts": [],
+      "start": "2027-07-08T17:30:00-07:00",
+      "end": "2027-07-08T19:30:00-07:00",
+      "format": "in_person",
+      "venue": "Oregon Bioscience Incubator",
+      "city": "Portland",
+      "region": "Portland Metro",
+      "categories": [
+        "networking"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.otradi.org/event/think-drink-trivia-night-7/",
+      "source_url": "https://www.otradi.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "summary": "Details coming soon…...",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-08-06",
+      "title": "Accelerate Biotech Happy Hour",
+      "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+      "co_hosts": [],
+      "start": "2027-08-05T17:30:00-07:00",
+      "end": "2027-08-05T19:00:00-07:00",
+      "format": "in_person",
+      "venue": "Oregon Bioscience Incubator",
+      "city": "Portland",
+      "region": "Portland Metro",
+      "categories": [
+        "life_science"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.otradi.org/event/accelerate-biotech-happy-hour-16/",
+      "source_url": "https://www.otradi.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "summary": "Details coming soon…...",
       "status": "confirmed",
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-02"
@@ -2161,6 +3129,28 @@
       "time_tbd": true
     },
     {
+      "id": "otradi-oregon-transl-think-drink-trivia-night-2027-10-08",
+      "title": "Think & Drink Trivia Night",
+      "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+      "co_hosts": [],
+      "start": "2027-10-07T17:30:00-07:00",
+      "end": "2027-10-07T19:30:00-07:00",
+      "format": "in_person",
+      "venue": "Oregon Bioscience Incubator",
+      "city": "Portland",
+      "region": "Portland Metro",
+      "categories": [
+        "networking"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.otradi.org/event/think-drink-trivia-night-8/",
+      "source_url": "https://www.otradi.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "summary": "Details coming soon…...",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
       "id": "economic-development-bend-venture-conference-bvc-2027-10-14",
       "title": "Bend Venture Conference (BVC)",
       "organizer": "Economic Development for Central Oregon (EDCO)",
@@ -2204,6 +3194,28 @@
       "registration_url": "https://innovatecascadeswest.org/#event-calendar",
       "source_url": "https://innovatecascadeswest.org/#event-calendar",
       "summary": "Event from Cascades West Innovation Hub in Eugene. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-11-05",
+      "title": "Accelerate Biotech Happy Hour",
+      "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+      "co_hosts": [],
+      "start": "2027-11-04T17:30:00-07:00",
+      "end": "2027-11-04T19:00:00-07:00",
+      "format": "in_person",
+      "venue": "Oregon Bioscience Incubator",
+      "city": "Portland",
+      "region": "Portland Metro",
+      "categories": [
+        "life_science"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.otradi.org/event/accelerate-biotech-happy-hour-17/",
+      "source_url": "https://www.otradi.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "summary": "Details coming soon…...",
       "status": "confirmed",
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-02"
@@ -2253,6 +3265,28 @@
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-02",
       "time_tbd": true
+    },
+    {
+      "id": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-12-03",
+      "title": "Accelerate Biotech Happy Hour",
+      "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+      "co_hosts": [],
+      "start": "2027-12-02T17:30:00-08:00",
+      "end": "2027-12-02T19:00:00-08:00",
+      "format": "in_person",
+      "venue": "Oregon Bioscience Incubator",
+      "city": "Portland",
+      "region": "Portland Metro",
+      "categories": [
+        "life_science"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.otradi.org/event/accelerate-biotech-happy-hour-18/",
+      "source_url": "https://www.otradi.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+      "summary": "Details coming soon…...",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02"
     }
   ]
 }

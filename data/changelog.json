@@ -2,6 +2,558 @@
   "changes": [
     {
       "action": "added",
+      "eventId": "rain-regional-accele-veneta-entrepreneur-coffee-meetup-2026-12-18",
+      "eventTitle": "Veneta Entrepreneur Coffee Meetup",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "RAIN (Regional Accelerator & Innovation Network)",
+        "date": "2026-12-18",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-12-03",
+      "eventTitle": "Accelerate Biotech Happy Hour",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+        "date": "2027-12-02",
+        "category": "life_science"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-11-05",
+      "eventTitle": "Accelerate Biotech Happy Hour",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+        "date": "2027-11-04",
+        "category": "life_science"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "otradi-oregon-transl-think-drink-trivia-night-2027-10-08",
+      "eventTitle": "Think & Drink Trivia Night",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+        "date": "2027-10-07",
+        "category": "networking"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-08-06",
+      "eventTitle": "Accelerate Biotech Happy Hour",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+        "date": "2027-08-05",
+        "category": "life_science"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "otradi-oregon-transl-think-drink-trivia-night-2027-07-09",
+      "eventTitle": "Think & Drink Trivia Night",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+        "date": "2027-07-08",
+        "category": "networking"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-06-04",
+      "eventTitle": "Accelerate Biotech Happy Hour",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+        "date": "2027-06-03",
+        "category": "life_science"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "otradi-oregon-transl-virtual-lunch-learn-topic-2027-05-20",
+      "eventTitle": "Virtual Lunch & Learn: Topic TBD",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+        "date": "2027-05-20",
+        "category": "training"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-05-07",
+      "eventTitle": "Accelerate Biotech Happy Hour",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+        "date": "2027-05-06",
+        "category": "life_science"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "otradi-oregon-transl-virtual-lunch-learn-topic-2027-04-22",
+      "eventTitle": "Virtual Lunch & Learn: Topic TBD",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+        "date": "2027-04-22",
+        "category": "training"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-04-02",
+      "eventTitle": "Accelerate Biotech Happy Hour",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+        "date": "2027-04-01",
+        "category": "life_science"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "otradi-oregon-transl-think-drink-trivia-night-2027-03-12",
+      "eventTitle": "Think & Drink Trivia Night",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+        "date": "2027-03-11",
+        "category": "networking"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "otradi-oregon-transl-virtual-lunch-learn-how-2027-02-17",
+      "eventTitle": "Virtual Lunch & Learn: How to Communicate Value Without Sounding Salesy",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+        "date": "2027-02-17",
+        "category": "training"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "otradi-oregon-transl-accelerate-biotech-happy-hour-2027-02-05",
+      "eventTitle": "Accelerate Biotech Happy Hour",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "OTRADI (Oregon Translational Research and Development Institute)",
+        "date": "2027-02-04",
+        "category": "life_science"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-coffee-talk-with-scori-2027-06-25",
+      "eventTitle": "Coffee Talk with SCORI and Klamath IDEA",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-06-25",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-talk-2027-06-22",
+      "eventTitle": "AI Talk",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-06-22",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-coffee-talk-with-scori-2027-05-28",
+      "eventTitle": "Coffee Talk with SCORI and Klamath IDEA",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-05-28",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-talk-2027-05-25",
+      "eventTitle": "AI Talk",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-05-25",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-quarterly-innovation-meeting-and-2027-05-13",
+      "eventTitle": "Quarterly Innovation Meeting and Year End Showcase (Lakeview)",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-05-13",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-oregon-innovation-showcase-2027-2027-05-10",
+      "eventTitle": "Oregon Innovation Showcase 2027",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-05-10",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-capital-readiness-session-2027-05-05",
+      "eventTitle": "Capital Readiness Session",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-05-05",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-talk-2027-04-27",
+      "eventTitle": "AI Talk",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-04-27",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-coffee-talk-with-scori-2027-04-23",
+      "eventTitle": "Coffee Talk with SCORI and Klamath IDEA",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-04-23",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-catalyze-klamath-final-competition-2027-04-15",
+      "eventTitle": "Catalyze Klamath Final Competition",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-04-15",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-innovation-hub-webinar-entrepreneur-2027-04-08",
+      "eventTitle": "Innovation Hub Webinar: Entrepreneur Success Stories",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-04-08",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-talk-2027-03-30",
+      "eventTitle": "AI Talk",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-03-30",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-coffee-talk-with-scori-2027-03-26",
+      "eventTitle": "Coffee Talk with SCORI and Klamath IDEA",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-03-26",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-founder-skills-series-2027-03-11",
+      "eventTitle": "Founder Skills Series",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-03-11",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-catalyze-klamath-shark-tech-2027-03-03",
+      "eventTitle": "Catalyze Klamath: Shark Tech Venture Pitch Contest",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-03-03",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-founder-skills-series-2027-03-02",
+      "eventTitle": "Founder Skills Series",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-03-02",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-angel-oregon-2027-entrepreneur-2027-03-02",
+      "eventTitle": "Angel Oregon 2027: Entrepreneur Registration",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-03-02",
+        "category": "life_science"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-coffee-talk-with-scori-2027-02-26",
+      "eventTitle": "Coffee Talk with SCORI and Klamath IDEA",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-02-26",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-founder-skills-series-2027-02-25",
+      "eventTitle": "Founder Skills Series",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-02-25",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-innovation-hub-webinar-mentors-2027-02-25",
+      "eventTitle": "Innovation Hub Webinar: Mentors and Technical Assistance",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-02-25",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-talk-2027-02-23",
+      "eventTitle": "AI Talk",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-02-23",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-founder-skills-series-2027-02-18",
+      "eventTitle": "Founder Skills Series",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-02-18",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-quarterly-innovation-meeting-klamath-2027-02-16",
+      "eventTitle": "Quarterly Innovation Meeting (Klamath Falls)",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-02-16",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-founder-skills-series-2027-02-11",
+      "eventTitle": "Founder Skills Series",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-02-11",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-capital-readiness-session-2027-02-10",
+      "eventTitle": "Capital Readiness Session",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-02-10",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-founder-skills-series-2027-02-04",
+      "eventTitle": "Founder Skills Series",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-02-04",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-2027-klamath-county-economic-2027-01-27",
+      "eventTitle": "2027 Klamath County Economic Summit",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-01-27",
+        "category": "conference"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-talk-2027-01-26",
+      "eventTitle": "AI Talk",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-01-26",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-omic-interactive-insights-session-2027-01-26",
+      "eventTitle": "OMIC R&D Interactive Insights Session: Klamath Falls",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-01-26",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-coffee-talk-with-scori-2027-01-22",
+      "eventTitle": "Coffee Talk with SCORI and Klamath IDEA",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-01-22",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-catalyze-klamath-team-formation-2027-01-20",
+      "eventTitle": "Catalyze Klamath: Team Formation",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-01-20",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "klamath-lake-countie-planning-your-business-transition-2027-01-13",
+      "eventTitle": "Planning Your Business Transition",
+      "timestamp": "2026-12-02T20:56:29.159Z",
+      "details": {
+        "organizer": "Klamath & Lake Counties Innovation Hub",
+        "date": "2027-01-13",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
       "eventId": "klamath-lake-countie-innovation-hub-webinar-partner-2027-01-06",
       "eventTitle": "Innovation Hub Webinar: Partner and Ecosystem Resources",
       "timestamp": "2026-12-02T20:53:18.378Z",
