@@ -205,7 +205,8 @@
       "summary": "Lean Six Sigma: Yellow Belt Training (Bend)",
       "status": "confirmed",
       "first_seen": "2026-11-18",
-      "last_verified": "2026-11-18"
+      "last_verified": "2026-11-18",
+      "time_tbd": true
     },
     {
       "id": "otradi-oregon-transl-accelerate-biotech-happy-hour-2026-12-04",
@@ -283,7 +284,8 @@
       "summary": "Data Uncorked Portland",
       "status": "confirmed",
       "first_seen": "2026-11-24",
-      "last_verified": "2026-11-24"
+      "last_verified": "2026-11-24",
+      "time_tbd": true
     },
     {
       "id": "technology-associati-innovation-summit-2026-the-2026-12-09",
@@ -397,7 +399,8 @@
       "summary": "Design of Experiments (Portland)",
       "status": "confirmed",
       "first_seen": "2026-11-18",
-      "last_verified": "2026-11-18"
+      "last_verified": "2026-11-18",
+      "time_tbd": true
     },
     {
       "id": "rain-florence-coffee-old-town-2026-12-18",
@@ -465,7 +468,8 @@
       "summary": "Event from Economic Development for Central Oregon (EDCO) in Redmond. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-02"
+      "last_verified": "2026-12-02",
+      "time_tbd": true
     },
     {
       "id": "oregon-startup-cente-westside-founder-coffee-january-2027-01-13",
@@ -510,7 +514,8 @@
       "summary": "Event from Economic Development for Central Oregon (EDCO) in Bend. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-02"
+      "last_verified": "2026-12-02",
+      "time_tbd": true
     },
     {
       "id": "oregon-startup-cente-westside-founder-coffee-february-2027-02-03",
@@ -556,7 +561,8 @@
       "status": "confirmed",
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-02",
-      "review_reason": "General business event from a regional development council; check it has a startup or innovation angle."
+      "review_reason": "General business event from a regional development council; check it has a startup or innovation angle.",
+      "time_tbd": true
     },
     {
       "id": "economic-development-central-oregon-pubtalk-2027-02-25",
@@ -578,7 +584,8 @@
       "summary": "Event from Economic Development for Central Oregon (EDCO) in Bend. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-02"
+      "last_verified": "2026-12-02",
+      "time_tbd": true
     },
     {
       "id": "oregon-startup-cente-westside-founder-coffee-march-2027-03-02",
@@ -669,7 +676,8 @@
       "summary": "Oregon’s Largest Hackathon is back! Are you in?",
       "status": "confirmed",
       "first_seen": "2026-11-18",
-      "last_verified": "2026-11-18"
+      "last_verified": "2026-11-18",
+      "time_tbd": true
     },
     {
       "id": "innovate-collaborate-2027-oregon-innovation-showcas-2027-05-10",
@@ -762,7 +770,8 @@
       "summary": "Oregon Pavilion @ BIO 2027",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-02"
+      "last_verified": "2026-12-02",
+      "time_tbd": true
     }
   ]
 }

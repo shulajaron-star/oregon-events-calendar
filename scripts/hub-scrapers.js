@@ -129,8 +129,9 @@ export function buildTimes(dayText, timeText) {
   if (!day) return null;
   const times = parseTimeRange(timeText);
   if (!times) {
-    // All-day event (no time stated): 00:00:00 per project convention.
-    return { start: pacificWallClock(day.y, day.m, day.d), end: null };
+    // Only a date is listed so far: store 00:00:00 per project convention and
+    // mark the time as not set yet, so each weekly harvest looks for it again.
+    return { start: pacificWallClock(day.y, day.m, day.d), end: null, time_tbd: true };
   }
   return {
     start: pacificWallClock(day.y, day.m, day.d, times.start.h, times.start.min),
@@ -258,6 +259,8 @@ function toEvent(cfg, raw) {
     first_seen: today,
     last_verified: today,
   };
+  // The source lists a date but no time yet (not a real all-day event).
+  if (raw.time_tbd) event.time_tbd = true;
 
   // Regional development councils also run general business events. Flag the
   // ones with no startup, innovation or life science angle for a scope call.
@@ -399,6 +402,22 @@ async function readEdco(cfg, page) {
   }).filter(Boolean);
 }
 
+/**
+ * JSON-LD start/end. A bare "2027-03-02" date means the time is not set yet;
+ * reading it as an instant would land on the afternoon before in Pacific time.
+ */
+function jsonLdTimes(ld) {
+  const dateOnly = v => /^\d{4}-\d{2}-\d{2}$/.test(String(v || '').trim());
+  if (dateOnly(ld.startDate)) {
+    const [y, m, d] = ld.startDate.trim().split('-').map(Number);
+    return { start: pacificWallClock(y, m, d), end: null, time_tbd: true };
+  }
+  return {
+    start: instantToPacific(new Date(ld.startDate)),
+    end: ld.endDate && !dateOnly(ld.endDate) ? instantToPacific(new Date(ld.endDate)) : null,
+  };
+}
+
 /** Wix Events: collect /event-details/ links, then read JSON-LD on each page. */
 async function readWixEvents(cfg, page) {
   const links = new Set();
@@ -422,8 +441,7 @@ async function readWixEvents(cfg, page) {
         const online = /OnlineEventAttendanceMode/.test(ld.eventAttendanceMode || '') || loc['@type'] === 'VirtualLocation';
         out.push(toEvent(cfg, {
           title: ld.name,
-          start: instantToPacific(new Date(ld.startDate)),
-          end: ld.endDate ? instantToPacific(new Date(ld.endDate)) : null,
+          ...jsonLdTimes(ld),
           location: online ? 'Online' : [loc.name, addr].filter(Boolean).join(', '),
           description: ld.description || '',
           url: link,

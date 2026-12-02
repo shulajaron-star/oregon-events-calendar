@@ -1984,6 +1984,12 @@
                 </div>
               </div>
               <div class="form-group">
+                <label style="font-weight: normal;">
+                  <input type="checkbox" id="manage-time-tbd-${event.id}">
+                  Time not announced yet (shows "Time TBD" and the weekly harvest looks for the time)
+                </label>
+              </div>
+              <div class="form-group">
                 <label>Cost</label>
                 <select id="manage-cost-${event.id}" class="form-control">
                   <option value="unknown">Unknown</option>
@@ -2975,6 +2981,7 @@
       const endParts = splitPacific(eventData.end);
       document.getElementById(`manage-end-date-${eventId}`).value = endParts.date;
       document.getElementById(`manage-end-time-${eventId}`).value = endParts.time;
+      document.getElementById(`manage-time-tbd-${eventId}`).checked = !!eventData.time_tbd;
 
       // Show the form
       const editForm = document.getElementById(`manage-edit-${eventId}`);
@@ -2999,6 +3006,8 @@
       const summary = document.getElementById(`manage-summary-${eventId}`).value;
       const endDate = document.getElementById(`manage-end-date-${eventId}`).value;
       const endTime = document.getElementById(`manage-end-time-${eventId}`).value;
+      // A start time means the time is known, whatever the box says
+      const timeTbd = document.getElementById(`manage-time-tbd-${eventId}`).checked && !time;
       const cost = document.getElementById(`manage-cost-${eventId}`).value;
       const coHosts = document.getElementById(`manage-cohosts-${eventId}`).value
         .split(',').map(c => c.trim()).filter(c => c.length > 0);
@@ -3046,7 +3055,8 @@
         source_url: sourceUrl || null,
         format: format,
         region: region,
-        status: status
+        status: status,
+        time_tbd: timeTbd
       };
 
       if (!confirm(`Save changes to "${title}"?\n\nThis will update the event in the calendar.`)) return;

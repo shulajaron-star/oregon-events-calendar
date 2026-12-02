@@ -87,6 +87,7 @@ oregon-events-calendar/
 **Data Files:**
 - All dates use ISO 8601 format with America/Los_Angeles timezone
 - All-day events use `00:00:00` time
+- Events whose source lists a date but no time yet also use `00:00:00`, plus `"time_tbd": true`. They show as "Time TBD", and the weekly harvest (scripts/update-tbd-times.js) fills in the time once the source sets it
 - Event IDs are stable slugs: `{organizer-slug}-{title-slug}-{date}`
 - Categories are arrays (events can have multiple tags)
 
@@ -194,12 +195,13 @@ These need to be verified as active, then presented for approval:
   "source_url": "https://...",
   "summary": "One or two sentences in your own words, never copied text",
   "status": "confirmed | needs_review | cancelled | postponed",
+  "time_tbd": "true (optional) when the source has set the date but not the time yet",
   "first_seen": "2026-01-15",
   "last_verified": "2026-01-15"
 }
 ```
 
-**Time zone**: All dates use America/Los_Angeles (Pacific Time). All-day events are marked with times of 00:00:00.
+**Time zone**: All dates use America/Los_Angeles (Pacific Time). All-day events are marked with times of 00:00:00. An event with `time_tbd: true` also has a 00:00:00 start, but it is waiting for its time rather than lasting all day.
 
 ### Source object in sources.json:
 ```json

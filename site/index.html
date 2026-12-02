@@ -236,6 +236,16 @@
       padding: 0.125rem 0.25rem;
     }
 
+    .time-tbd-label {
+      font-size: 0.7em;
+      font-weight: 600;
+      margin-right: 4px;
+      padding: 0 4px;
+      border-radius: 3px;
+      background: rgba(255, 255, 255, 0.85);
+      color: #1e3a8a;
+    }
+
     .fc-daygrid-event-dot {
       display: none;
     }
@@ -909,6 +919,22 @@
         eventClassNames: function(arg) {
           const categories = arg.event.extendedProps.eventData.categories || [];
           return categories.map(cat => `event-${cat}`);
+        },
+        // The source has set the date but not the time yet: say so instead of "all-day"
+        eventDidMount: function(arg) {
+          if (!arg.event.extendedProps.eventData.time_tbd) return;
+          arg.el.title = 'Time to be announced';
+          // List view: replace "all-day" in the time column
+          const timeCell = arg.el.querySelector('.fc-list-event-time');
+          if (timeCell) timeCell.textContent = 'Time TBD';
+          // Month view: put a small label before the title
+          const titleEl = arg.el.querySelector('.fc-event-title');
+          if (titleEl && !timeCell) {
+            const tbd = document.createElement('span');
+            tbd.className = 'time-tbd-label';
+            tbd.textContent = 'Time TBD';
+            titleEl.prepend(tbd);
+          }
         }
       });
       calendar.render();
@@ -1288,7 +1314,9 @@
       if (endDate && !sameDay) dateDisplay += ' to ' + dayFmt.format(endDate);
 
       let timeDisplay;
-      if (isAllDay) {
+      if (event.time_tbd) {
+        timeDisplay = 'To be announced. Check the event page for the latest.';
+      } else if (isAllDay) {
         timeDisplay = 'All day';
       } else {
         timeDisplay = timeFmt.format(startDate);

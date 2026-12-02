@@ -167,6 +167,11 @@ function formatDateToPacific(dateString) {
   }
 }
 
+// Helper: Does a date text state a time of day? ("6:30 PM", "9am", "noon")
+function hasClockTime(text) {
+  return /\b\d{1,2}(:\d{2})\b|\b\d{1,2}\s*(a\.?m\.?|p\.?m\.?)(?![a-z])|\bnoon\b/i.test(text || '');
+}
+
 // Helper: Parse date from text
 function parseDate(dateText) {
   if (!dateText) return null;
@@ -766,6 +771,12 @@ function processScrapedEvents(scrapedEvents, sourceName, sourceUrl) {
         first_seen: new Date().toISOString().split('T')[0],
         last_verified: new Date().toISOString().split('T')[0]
       };
+
+      // The page gave a date but no time yet. Mark it so the weekly harvest
+      // looks for the time again (scripts/update-tbd-times.js).
+      if (formattedStart.includes('T00:00:00') && !hasClockTime(event.dateText)) {
+        eventObj.time_tbd = true;
+      }
 
       processedEvents.push(eventObj);
       console.log(`  ✓ Parsed: ${event.title} (${formattedStart.split('T')[0]})`);
