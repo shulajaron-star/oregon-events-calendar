@@ -536,6 +536,29 @@
       "last_verified": "2026-11-24"
     },
     {
+      "id": "economic-development-edco-annual-luncheon-2027-02-11",
+      "title": "EDCO Annual Luncheon",
+      "organizer": "Economic Development for Central Oregon (EDCO)",
+      "co_hosts": [],
+      "start": "2027-02-11T00:00:00-08:00",
+      "end": null,
+      "format": "in_person",
+      "venue": "Riverhouse, Bend",
+      "city": "Bend",
+      "region": "Central Oregon",
+      "categories": [
+        "startup"
+      ],
+      "cost": "unknown",
+      "registration_url": "https://www.edcoinfo.com/events",
+      "source_url": "https://www.edcoinfo.com/events",
+      "summary": "Event from Economic Development for Central Oregon (EDCO) in Bend. See the event page for details.",
+      "status": "confirmed",
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-02",
+      "review_reason": "General business event from a regional development council; check it has a startup or innovation angle."
+    },
+    {
       "id": "oregon-startup-cente-westside-founder-coffee-march-2027-03-02",
       "title": "Westside Founder Coffee - March 2027",
       "organizer": "Oregon Startup Center",
