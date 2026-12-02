@@ -89,6 +89,7 @@ for (const event of currentEvents) {
     start: new Date(event.start),
     summary: event.title,
     description: [
+      event.time_tbd ? 'Time to be announced. Check the event page for updates.' : null,
       event.summary,
       `Organizer: ${event.organizer}`,
       event.virtual_meeting_url ? `Join online: ${event.virtual_meeting_url}` : null,

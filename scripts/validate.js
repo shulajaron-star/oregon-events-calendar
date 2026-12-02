@@ -183,6 +183,16 @@ function validateEvent(event, allIds) {
     }
   }
 
+  // time_tbd marks an event whose source gave a date but no time yet.
+  // It must stay a date-only (00:00:00) start until the time is filled in.
+  if ('time_tbd' in event) {
+    if (typeof event.time_tbd !== 'boolean') {
+      error(`Event ${event.id}: time_tbd must be true or false`);
+    } else if (event.time_tbd && event.start && !event.start.includes('T00:00:00')) {
+      warn(`Event ${event.id}: time_tbd is set but the start already has a time (${event.start})`);
+    }
+  }
+
   // Validate co_hosts is an array
   if (event.co_hosts && !Array.isArray(event.co_hosts)) {
     error(`Event ${event.id}: co_hosts must be an array`);

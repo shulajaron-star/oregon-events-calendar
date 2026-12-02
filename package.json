@@ -10,6 +10,7 @@
     "harvest": "node scripts/harvest-ics-feeds.js",
     "harvest:html": "node scripts/harvest-html-pages.js",
     "harvest:all": "npm run harvest && npm run harvest:html",
+    "times:update": "node scripts/update-tbd-times.js",
     "deduplicate": "node scripts/deduplicate-events.js",
     "qc:review": "node scripts/qc-review.js",
     "qc:approve": "node scripts/qc-approve.js && npm run deduplicate && npm run validate && npm run build",

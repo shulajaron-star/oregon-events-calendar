@@ -49,6 +49,11 @@ jobs:
         run: node scripts/harvest-ics-feeds.js
         continue-on-error: true
 
+      # Events whose source listed only a date are marked time_tbd. If this
+      # harvest found their time, copy it onto the calendar event.
+      - name: Fill in times that sources have now announced
+        run: node scripts/update-tbd-times.js
+
       - name: Skip events already on the calendar or rejected
         run: node scripts/filter-pending.js
 
@@ -60,7 +65,7 @@ jobs:
           COUNT=$(node -e "console.log(require('./data/events-pending.json').events?.length || 0)")
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/events-pending.json data/events.json
+          git add data/events-pending.json data/events.json data/changelog.json
           if git diff --cached --quiet; then
             echo "No changes from this harvest."
             exit 0

@@ -124,6 +124,11 @@ exports.handler = async (event, context) => {
           ...updates,
           last_verified: new Date().toISOString().split('T')[0]
         };
+        // "Time TBD" ends once a start time is entered or the box is unticked
+        const updated = eventsJson.events[eventIndex];
+        if (updates.time_tbd === false || (updated.start && !updated.start.includes('T00:00:00'))) {
+          delete updated.time_tbd;
+        }
       }
 
       const updateDescription = updates.status === 'cancelled' ? 'Mark as cancelled' : 'Update';

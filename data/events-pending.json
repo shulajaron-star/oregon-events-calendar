@@ -20,7 +20,8 @@
       "summary": "Event from Economic Development for Central Oregon (EDCO) in Bend. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "time_tbd": true
     },
     {
       "id": "economic-development-2027-prineville-crook-county-2027-03-04",
@@ -43,7 +44,8 @@
       "status": "needs_review",
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-01",
-      "review_reason": "General business event from a regional development council; check it has a startup or innovation angle."
+      "review_reason": "General business event from a regional development council; check it has a startup or innovation angle.",
+      "time_tbd": true
     },
     {
       "id": "economic-development-central-oregon-pubtalk-2027-03-18",
@@ -65,7 +67,8 @@
       "summary": "Event from Economic Development for Central Oregon (EDCO) in Bend. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "time_tbd": true
     },
     {
       "id": "economic-development-redi-annual-luncheon-2027-04-07",
@@ -88,7 +91,8 @@
       "status": "needs_review",
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-01",
-      "review_reason": "General business event from a regional development council; check it has a startup or innovation angle."
+      "review_reason": "General business event from a regional development council; check it has a startup or innovation angle.",
+      "time_tbd": true
     },
     {
       "id": "economic-development-sled-annual-luncheon-2027-2027-04-13",
@@ -111,7 +115,8 @@
       "status": "needs_review",
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-01",
-      "review_reason": "General business event from a regional development council; check it has a startup or innovation angle."
+      "review_reason": "General business event from a regional development council; check it has a startup or innovation angle.",
+      "time_tbd": true
     },
     {
       "id": "economic-development-central-oregon-pubtalk-2027-04-22",
@@ -133,7 +138,8 @@
       "summary": "Event from Economic Development for Central Oregon (EDCO) in Bend. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "time_tbd": true
     },
     {
       "id": "economic-development-central-oregon-pubtalk-2027-05-27",
@@ -155,7 +161,8 @@
       "summary": "Event from Economic Development for Central Oregon (EDCO) in Bend. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "time_tbd": true
     },
     {
       "id": "economic-development-made-redmond-tour-2027-06-11",
@@ -178,7 +185,8 @@
       "status": "needs_review",
       "first_seen": "2026-12-01",
       "last_verified": "2026-12-01",
-      "review_reason": "General business event from a regional development council; check it has a startup or innovation angle."
+      "review_reason": "General business event from a regional development council; check it has a startup or innovation angle.",
+      "time_tbd": true
     },
     {
       "id": "economic-development-central-oregon-pubtalk-2027-06-24",
@@ -200,7 +208,8 @@
       "summary": "Event from Economic Development for Central Oregon (EDCO) in Bend. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "time_tbd": true
     },
     {
       "id": "economic-development-central-oregon-pubtalk-2027-09-23",
@@ -222,7 +231,8 @@
       "summary": "Event from Economic Development for Central Oregon (EDCO). See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "time_tbd": true
     },
     {
       "id": "economic-development-bend-venture-conference-bvc-2027-10-14",
@@ -246,7 +256,8 @@
       "summary": "Event from Economic Development for Central Oregon (EDCO) in Bend. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "time_tbd": true
     },
     {
       "id": "economic-development-central-oregon-pubtalk-2027-11-18",
@@ -268,7 +279,8 @@
       "summary": "Event from Economic Development for Central Oregon (EDCO) in Bend. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "time_tbd": true
     },
     {
       "id": "metro-region-innovat-startup-cafe-2027-01-14",
@@ -1963,7 +1975,8 @@
       "summary": "Partner Event from Klamath & Lake Counties Innovation Hub. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "time_tbd": true
     },
     {
       "id": "klamath-lake-countie-founder-skills-series-2027-03-02",
@@ -2007,7 +2020,8 @@
       "summary": "Competition from Klamath & Lake Counties Innovation Hub. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "time_tbd": true
     },
     {
       "id": "klamath-lake-countie-sector-roundtable-klamath-falls-2027-03-10",
@@ -2163,7 +2177,8 @@
       "summary": "Competition from Klamath & Lake Counties Innovation Hub. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "time_tbd": true
     },
     {
       "id": "klamath-lake-countie-coffee-talk-with-scori-2027-04-23",
@@ -2277,7 +2292,8 @@
       "summary": "Partner Event from Klamath & Lake Counties Innovation Hub. See the event page for details.",
       "status": "confirmed",
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "time_tbd": true
     },
     {
       "id": "klamath-lake-countie-quarterly-innovation-meeting-and-2027-05-13",

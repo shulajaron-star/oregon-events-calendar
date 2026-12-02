@@ -89,7 +89,8 @@ For new events, create with this structure:
 
 **Time Zones**: All dates use America/Los_Angeles timezone (-07:00 PDT or -08:00 PST)
 - All-day events: Use T00:00:00
-- If time not stated: Leave blank or use 00:00:00 and note in summary
+- If only the date is stated so far: use T00:00:00 and set `"time_tbd": true`. The public calendar shows "Time TBD", and each weekly run looks for the time again (scripts/update-tbd-times.js checks this week's harvest and the event's own page)
+- When a `time_tbd` event now shows a time on its source, update `start`/`end`, remove `time_tbd`, and set `last_verified`
 
 **Categories**: Choose all that apply:
 - startup, training, investor, life_science, networking, conference, underrepresented_founders
