@@ -2,6 +2,18 @@
   "changes": [
     {
       "action": "added",
+      "eventId": "economic-development-central-oregon-pubtalk-2027-01-28",
+      "eventTitle": "Central Oregon PubTalk",
+      "timestamp": "2026-12-02T20:06:22.705Z",
+      "details": {
+        "organizer": "Economic Development for Central Oregon (EDCO)",
+        "date": "2027-01-28",
+        "category": "networking"
+      },
+      "note": "Approved via admin interface"
+    },
+    {
+      "action": "added",
       "eventId": "economic-development-redi-annual-investor-social-2027-01-13",
       "eventTitle": "REDI Annual Investor Social",
       "timestamp": "2026-12-02T20:06:12.154Z",
