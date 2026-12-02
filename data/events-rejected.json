@@ -1,1 +1,12 @@
-{ "events": [] }
+{
+  "events": [
+    {
+      "id": "oregon-life-sciences-root-cause-analysis-and-2027-01-11",
+      "key": "root cause analysis and corrective action@2027-01-11",
+      "title": "Root Cause Analysis and Corrective Action",
+      "start": "2027-01-11T00:00:00-08:00",
+      "organizer": "Oregon Life Sciences (OLS)",
+      "rejected_on": "2026-12-02"
+    }
+  ]
+}
