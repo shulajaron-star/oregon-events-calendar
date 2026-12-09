@@ -2,6 +2,138 @@
   "changes": [
     {
       "action": "added",
+      "eventId": "rain-regional-accele-rainmaker-agriculture-accelerator-sign-2026-12-18",
+      "eventTitle": "RAINmaker Agriculture Accelerator Sign-Up Deadline",
+      "timestamp": "2026-12-09T18:21:11.309Z",
+      "details": {
+        "organizer": "RAIN (Regional Accelerator & Innovation Network)",
+        "date": "2026-12-18",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-open-lab-design-thinking-2027-01-28",
+      "eventTitle": "OPEN LAB | Design Thinking",
+      "timestamp": "2026-12-09T18:21:11.309Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-28",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-ideation-open-session-2027-01-27",
+      "eventTitle": "Ideation - open session",
+      "timestamp": "2026-12-09T18:21:11.309Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-27",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-million-cups-2027-01-27",
+      "eventTitle": "1 Million Cups",
+      "timestamp": "2026-12-09T18:21:11.309Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-27",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "southern-oregon-inno-design-thinking-open-lab-2027-01-26",
+      "eventTitle": "Design thinking - open lab",
+      "timestamp": "2026-12-09T18:21:11.309Z",
+      "details": {
+        "organizer": "Southern Oregon Innovation Hub",
+        "date": "2027-01-26",
+        "category": "training"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-onami-innovation-exchange-dec-2026-12-09",
+      "eventTitle": "ONAMI Innovation Exchange, Dec. 9, 2026",
+      "timestamp": "2026-12-09T18:21:11.309Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2026-12-09",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "cascades-west-innova-smartups-2026-12-08",
+      "eventTitle": "SMARTUPS",
+      "timestamp": "2026-12-09T18:21:11.309Z",
+      "details": {
+        "organizer": "Cascades West Innovation Hub",
+        "date": "2026-12-08",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "oregon-startup-cente-building-grant-engine-part-2027-03-16",
+      "eventTitle": "Building a Grant Engine - Part 3",
+      "timestamp": "2026-12-09T18:21:11.309Z",
+      "details": {
+        "organizer": "Oregon Startup Center",
+        "date": "2027-03-16",
+        "category": "investor"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "oregon-startup-cente-building-grant-engine-part-2027-02-16",
+      "eventTitle": "Building a Grant Engine - Part 2",
+      "timestamp": "2026-12-09T18:21:11.309Z",
+      "details": {
+        "organizer": "Oregon Startup Center",
+        "date": "2027-02-16",
+        "category": "investor"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "oregon-startup-cente-building-grant-engine-part-2027-01-19",
+      "eventTitle": "Building a Grant Engine - Part 1",
+      "timestamp": "2026-12-09T18:21:11.309Z",
+      "details": {
+        "organizer": "Oregon Startup Center",
+        "date": "2027-01-19",
+        "category": "investor"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
+      "eventId": "oregon-startup-cente-investor-mindset-and-2027-star-2026-12-17",
+      "eventTitle": "Investor Mindset and 2027 Startup Challenge Overview",
+      "timestamp": "2026-12-09T18:21:11.309Z",
+      "details": {
+        "organizer": "Oregon Startup Center",
+        "date": "2026-12-17",
+        "category": "startup"
+      },
+      "note": "Approved via admin interface (batch publish)"
+    },
+    {
+      "action": "added",
       "eventId": "rain-regional-accele-veneta-entrepreneur-coffee-meetup-2026-12-18",
       "eventTitle": "Veneta Entrepreneur Coffee Meetup",
       "timestamp": "2026-12-02T20:56:29.159Z",
