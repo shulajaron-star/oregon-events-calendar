@@ -16,5 +16,6 @@ jobs:
           node-version: '20'
       - run: npm install
       - run: npx playwright install chromium
-      - run: node scripts/probe-oen.cjs
-      - run: node scripts/harvest-html-pages.js --source OEN --dry-run || true
+      - run: node scripts/harvest-html-pages.js --source OEN
+      - run: node scripts/harvest-html-pages.js --source 'Oregon Startup Center'
+      - run: node -e "const e=require('./data/events-pending.json').events; for (const x of e) console.log(x.start, x.time_tbd||'', x.title)"

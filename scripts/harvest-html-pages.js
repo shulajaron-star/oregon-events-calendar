@@ -338,58 +338,51 @@ async function scrapeOEN(page) {
     const events = await page.evaluate(() => {
       const eventElements = [];
 
-      // Get the current month/year from the calendar header
-      const headerText = document.querySelector('th[colspan]')?.textContent?.trim() || '';
-      const monthYearMatch = headerText.match(/(\w+)\s+(\d{4})/);
-      const currentMonth = monthYearMatch ? monthYearMatch[1] : 'November';
-      const currentYear = monthYearMatch ? monthYearMatch[2] : '2026';
+      const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
+        'August', 'September', 'October', 'November', 'December'];
 
-      // OEN uses a calendar view - calendar cells are in rows
-      const calendarRows = document.querySelectorAll('tr');
+      // Month shown, from the header cell ("December 2026"). Used only when a
+      // day cell has no day link to read the date from.
+      const headerText = document.querySelector('td.necYearTextTdBig')?.textContent?.trim() || '';
+      const headerMatch = headerText.match(/([A-Za-z]+)\s+(\d{4})/);
 
-      calendarRows.forEach(row => {
-        const cells = row.querySelectorAll('td');
-
-        cells.forEach((cell, index) => {
-          try {
-            // Try to find the day number in the cell (usually first text node or small number)
-            const cellText = cell.textContent?.trim() || '';
-            const dayMatch = cellText.match(/^(\d{1,2})/);
-            const dayNum = dayMatch ? dayMatch[1] : null;
-
-            // Look for event links within this cell
-            const links = cell.querySelectorAll('a');
-
-            links.forEach(link => {
-              const title = link.textContent?.trim();
-              const url = link.href;
-
-              // Skip empty links, navigation links, or day number links
-              if (!title || title.length < 10 || title.includes('<<') || title.includes('>>')) {
-                return;
-              }
-
-              // Construct date with day number if we have it
-              let dateText = '';
-              if (dayNum) {
-                dateText = `${currentMonth} ${dayNum}, ${currentYear}`;
-              } else {
-                dateText = `${currentMonth} 1, ${currentYear}`; // Fallback
-              }
-
-              if (title && url) {
-                eventElements.push({
-                  title,
-                  dateText,
-                  location: '',
-                  description: title,
-                  url
-                });
-              }
-            });
-          } catch (err) {
-            // Silently continue
+      // Each day cell starts with a link like
+      // /nx/portal/event-list?year=2026&month=11&day=9 (month counts from 0),
+      // followed by one link per event (/nx/portal/event-detail?event=...).
+      document.querySelectorAll('td').forEach(cell => {
+        // Skip layout cells that wrap the whole calendar table
+        if (cell.querySelector('td')) return;
+        let dateText = '';
+        const dayLink = cell.querySelector('a[href*="event-list"]');
+        if (dayLink) {
+          const params = new URL(dayLink.href, location.href).searchParams;
+          const year = Number(params.get('year'));
+          const month = Number(params.get('month'));
+          const day = Number(params.get('day'));
+          if (year && month >= 0 && month <= 11 && day >= 1 && day <= 31) {
+            dateText = `${monthNames[month]} ${day}, ${year}`;
           }
+        }
+        if (!dateText && headerMatch) {
+          const dayNum = (dayLink?.textContent || '').trim().match(/^\d{1,2}$/)?.[0];
+          if (dayNum) dateText = `${headerMatch[1]} ${dayNum}, ${headerMatch[2]}`;
+        }
+
+        cell.querySelectorAll('a[href*="event-detail"]').forEach(link => {
+          const title = link.textContent?.trim();
+          const url = link.href;
+          if (!title || !url) return;
+          if (!dateText) {
+            console.log(`OEN: no date found for "${title}"`);
+            return;
+          }
+          eventElements.push({
+            title,
+            dateText,
+            location: '',
+            description: title,
+            url
+          });
         });
       });
 
@@ -682,8 +675,10 @@ async function scrapeOregonStartupCenter(page) {
         const description = rest.slice(rest.length > 2 ? 2 : 1).join(' ');
         if (!title) return;
 
-        // Year: from the title ("... - January 2027"), else the next time this date comes up
-        let year = (title.match(/\b(20\d{2})\b/) || [])[1];
+        // Year: from a "Month YYYY" in the title ("... - January 2027"), else the
+        // next time this date comes up. A bare year ("2027 Startup Challenge") is
+        // not the event's year.
+        let year = (title.match(new RegExp(`\\b(?:${months})\\s+(20\\d{2})\\b`, 'i')) || [])[1];
         if (!year) {
           const now = new Date();
           year = now.getFullYear();
@@ -717,7 +712,9 @@ async function scrapeOregonStartupCenter(page) {
 // Process scraped events into standard format
 function processScrapedEvents(scrapedEvents, sourceName, sourceUrl) {
   const processedEvents = [];
+  // Start of today: an event dated today with no time (midnight) is not past
   const today = new Date();
+  today.setHours(0, 0, 0, 0);
   const endOf2027 = new Date('2027-12-31T23:59:59-08:00');
 
   for (const event of scrapedEvents) {
