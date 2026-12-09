@@ -1,28 +1,3 @@
 {
-  "events": [
-    {
-      "id": "technology-associati-the-10th-international-conference-2027-03-16",
-      "title": "The 10th International Conference on Immersion & Dual Language Education",
-      "organizer": "Technology Association of Oregon (TAO)",
-      "co_hosts": [],
-      "start": "2027-03-16T00:00:00-07:00",
-      "end": null,
-      "format": "in_person",
-      "venue": null,
-      "city": null,
-      "region": "Statewide/Virtual",
-      "categories": [
-        "training",
-        "conference"
-      ],
-      "cost": "unknown",
-      "registration_url": "https://www.techoregon.org/event/the-10th-international-conference-on-immersion-dual-language-education",
-      "source_url": "https://www.techoregon.org/events",
-      "summary": "The 10th International Conference on Immersion & Dual Language Education",
-      "status": "confirmed",
-      "first_seen": "2026-12-08",
-      "last_verified": "2026-12-08",
-      "time_tbd": true
-    }
-  ]
+  "events": []
 }

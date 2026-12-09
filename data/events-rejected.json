@@ -103,6 +103,14 @@
       "start": "2027-05-20T12:00:00-07:00",
       "organizer": "Klamath & Lake Counties Innovation Hub",
       "rejected_on": "2026-12-02"
+    },
+    {
+      "id": "technology-associati-the-10th-international-conference-2027-03-16",
+      "key": "the 10th international conference on immersion dual language education@2027-03-16",
+      "title": "The 10th International Conference on Immersion & Dual Language Education",
+      "start": "2027-03-16T00:00:00-07:00",
+      "organizer": "Technology Association of Oregon (TAO)",
+      "rejected_on": "2026-12-09"
     }
   ]
 }
